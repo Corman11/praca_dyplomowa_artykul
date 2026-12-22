@@ -1,0 +1,412 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{raul2025react}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=b1cda130353772bd1e8bc445c907749e}{%
+           family={Raul},
+           familyi={R\bibinitperiod},
+           given={Sanika\bibnamedelima Laxman},
+           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=fa8880579bf7135d7b67a2878aa5d50a}{%
+           family={Kevadiya},
+           familyi={K\bibinitperiod},
+           given={Parth},
+           giveni={P\bibinitperiod}}}%
+        {{hash=a15d6603f8b65613ca5d6f7e1b8cccab}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Zaheer},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=b039110ef9c58f6962cd6328aada2fe7}{%
+           family={Pereira},
+           familyi={P\bibinitperiod},
+           given={Janisa},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{519325873cbaf8bb62e7f6e4d7541e46}
+      \strng{fullhash}{734617937f6590b77baa72ecd5b9b6b3}
+      \strng{fullhashraw}{734617937f6590b77baa72ecd5b9b6b3}
+      \strng{bibnamehash}{519325873cbaf8bb62e7f6e4d7541e46}
+      \strng{authorbibnamehash}{519325873cbaf8bb62e7f6e4d7541e46}
+      \strng{authornamehash}{519325873cbaf8bb62e7f6e4d7541e46}
+      \strng{authorfullhash}{734617937f6590b77baa72ecd5b9b6b3}
+      \strng{authorfullhashraw}{734617937f6590b77baa72ecd5b9b6b3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2025 International Conference on Engineering Innovations and Technologies (ICoEIT)}
+      \field{title}{A React. js-Based Approach for Enhancing Content Management and User Experience in Dynamic Web Applications}
+      \field{year}{2025}
+      \field{pages}{89\bibrangedash 94}
+      \range{pages}{6}
+    \endentry
+    \entry{hayward2016react}{book}{}{}
+      \name{author}{7}{}{%
+        {{hash=a944d98c1d5de5caf41f6dcef23dd5cc}{%
+           family={Hayward},
+           familyi={H\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=977f8c5ebc141b48c3aa84f8eab81885}{%
+           family={Fedosejev},
+           familyi={F\bibinitperiod},
+           given={Artemij},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d71c69a61530ec4e8023866ea2aa6dd1}{%
+           family={Prusty},
+           familyi={P\bibinitperiod},
+           given={Narayan},
+           giveni={N\bibinitperiod}}}%
+        {{hash=a788b093fedcffd43a54c6d6c35e62b6}{%
+           family={Horton},
+           familyi={H\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0591c5bc275af371273a359af6a9b474}{%
+           family={Vice},
+           familyi={V\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod}}}%
+        {{hash=7bc1ce846431367be1386b1bf1599eb1}{%
+           family={Holmes},
+           familyi={H\bibinitperiod},
+           given={Ethan},
+           giveni={E\bibinitperiod}}}%
+        {{hash=c44d608a46cf5a1ee99b6dc171e749c3}{%
+           family={Bray},
+           familyi={B\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Packt Publishing Ltd}%
+      }
+      \strng{namehash}{784cc46e090b7df57642081232016425}
+      \strng{fullhash}{48d8a5f1c0e800f03b630c21c8cf899e}
+      \strng{fullhashraw}{48d8a5f1c0e800f03b630c21c8cf899e}
+      \strng{bibnamehash}{784cc46e090b7df57642081232016425}
+      \strng{authorbibnamehash}{784cc46e090b7df57642081232016425}
+      \strng{authornamehash}{784cc46e090b7df57642081232016425}
+      \strng{authorfullhash}{48d8a5f1c0e800f03b630c21c8cf899e}
+      \strng{authorfullhashraw}{48d8a5f1c0e800f03b630c21c8cf899e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{React: Building Modern Web Applications}
+      \field{year}{2016}
+    \endentry
+    \entry{bertoli2017react}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=95452bae91519a05e5f88bc720279817}{%
+           family={Bertoli},
+           familyi={B\bibinitperiod},
+           given={Michele},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Packt Publishing Ltd}%
+      }
+      \strng{namehash}{95452bae91519a05e5f88bc720279817}
+      \strng{fullhash}{95452bae91519a05e5f88bc720279817}
+      \strng{fullhashraw}{95452bae91519a05e5f88bc720279817}
+      \strng{bibnamehash}{95452bae91519a05e5f88bc720279817}
+      \strng{authorbibnamehash}{95452bae91519a05e5f88bc720279817}
+      \strng{authornamehash}{95452bae91519a05e5f88bc720279817}
+      \strng{authorfullhash}{95452bae91519a05e5f88bc720279817}
+      \strng{authorfullhashraw}{95452bae91519a05e5f88bc720279817}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{React Design Patterns and Best Practices}
+      \field{year}{2017}
+    \endentry
+    \entry{scott2015spa}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b66936cf0f733931aa535828fe07a44f}{%
+           family={Scott\bibnamedelima Jr},
+           familyi={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           given={Emmit\bibnamedelima A},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Simon}%
+        {Schuster}%
+      }
+      \strng{namehash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{fullhash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{fullhashraw}{b66936cf0f733931aa535828fe07a44f}
+      \strng{bibnamehash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{authorbibnamehash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{authornamehash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{authorfullhash}{b66936cf0f733931aa535828fe07a44f}
+      \strng{authorfullhashraw}{b66936cf0f733931aa535828fe07a44f}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{SPA Design and Architecture: Understanding single-page web applications}
+      \field{year}{2015}
+    \endentry
+    \entry{li2024design}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=a40d576b1592c607417a95d741c0e8d4}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Ling},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b4cc71f66ccd6f55b877380a708a101e}{%
+           family={Gui},
+           familyi={G\bibinitperiod},
+           given={Lin},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{fullhash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{fullhashraw}{cd69c56e54154860880b0368fa5346d7}
+      \strng{bibnamehash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{authorbibnamehash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{authornamehash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{authorfullhash}{cd69c56e54154860880b0368fa5346d7}
+      \strng{authorfullhashraw}{cd69c56e54154860880b0368fa5346d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2024 3rd International Conference on Artificial Intelligence and Computer Information Technology (AICIT)}
+      \field{title}{Design and Development of an Online Education System Based on SpringBoot}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 6}
+      \range{pages}{6}
+    \endentry
+    \entry{Song2014/03}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=eb658f8cdc841d35a48afc3cd24fca12}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Bo},
+           giveni={B\bibinitperiod}}}%
+        {{hash=008d58b56a7410853bca254d1ea0be4d}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Yejun},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Atlantis Press}%
+      }
+      \strng{namehash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{fullhash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{fullhashraw}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{bibnamehash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{authorbibnamehash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{authornamehash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{authorfullhash}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \strng{authorfullhashraw}{73a2420dd03aa31e85e0b8da456e7b4d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2014 International Conference on Mechatronics, Control and Electronic Engineering}
+      \field{isbn}{978-94-62520-31-8}
+      \field{issn}{1951-6851}
+      \field{title}{An e-Learning System Based on GWT and Spring MVC}
+      \field{year}{2014/03}
+      \field{pages}{659\bibrangedash 662}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.2991/mce-14.2014.147
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.2991/mce-14.2014.147
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.2991/mce-14.2014.147
+      \endverb
+    \endentry
+    \entry{mahajan2016usage}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=d08aa4be0060a64764309b2cd51a49af}{%
+           family={Mahajan},
+           familyi={M\bibinitperiod},
+           given={Renuka},
+           giveni={R\bibinitperiod}}}%
+        {{hash=ab834de3d2c16d74886829360ddcffbe}{%
+           family={Sodhi},
+           familyi={S\bibinitperiod},
+           given={JS},
+           giveni={J\bibinitperiod}}}%
+        {{hash=0342db241d49f175cf297b5cdf30d757}{%
+           family={Mahajan},
+           familyi={M\bibinitperiod},
+           given={Vishal},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{fullhash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{fullhashraw}{fcf12b7023393b6273af2611e48f2541}
+      \strng{bibnamehash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{authorbibnamehash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{authornamehash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{authorfullhash}{fcf12b7023393b6273af2611e48f2541}
+      \strng{authorfullhashraw}{fcf12b7023393b6273af2611e48f2541}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Education and Information Technologies}
+      \field{number}{1}
+      \field{title}{Usage patterns discovery from a web log in an Indian e-learning site: A case study}
+      \field{volume}{21}
+      \field{year}{2016}
+      \field{pages}{123\bibrangedash 148}
+      \range{pages}{26}
+    \endentry
+    \entry{weigle2013english}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=41823bae5494d6c046ca0af35bb97be5}{%
+           family={Weigle},
+           familyi={W\bibinitperiod},
+           given={Sara\bibnamedelima C},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{fullhash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{fullhashraw}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{bibnamehash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{authorbibnamehash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{authornamehash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{authorfullhash}{41823bae5494d6c046ca0af35bb97be5}
+      \strng{authorfullhashraw}{41823bae5494d6c046ca0af35bb97be5}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of automated essay evaluation}
+      \field{title}{English as a second language writing and automated essay evaluation}
+      \field{year}{2013}
+      \field{pages}{36\bibrangedash 54}
+      \range{pages}{19}
+    \endentry
+    \entry{yannakoudakis2018developing}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=dbd61f3c096bbb90493d21827d98efc3}{%
+           family={Yannakoudakis},
+           familyi={Y\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=9af7fdd1517fd5b0b2f31b77c546a887}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={{Ø}istein\bibnamedelima E},
+           giveni={Ø\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=d28573cefbe5aa5665f0fe75d69c38b4}{%
+           family={Geranpayeh},
+           familyi={G\bibinitperiod},
+           given={Ardeshir},
+           giveni={A\bibinitperiod}}}%
+        {{hash=aa58ebc25e8f8fff0c2bce0a3e6906c9}{%
+           family={Briscoe},
+           familyi={B\bibinitperiod},
+           given={Ted},
+           giveni={T\bibinitperiod}}}%
+        {{hash=622bf5e3540cf2d15b8e5f1edd2a4268}{%
+           family={Nicholls},
+           familyi={N\bibinitperiod},
+           given={Diane},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{9c52e605d5eae3487297198d13c73c48}
+      \strng{fullhash}{4bdd014b647c8248e6c52075248bf29f}
+      \strng{fullhashraw}{4bdd014b647c8248e6c52075248bf29f}
+      \strng{bibnamehash}{9c52e605d5eae3487297198d13c73c48}
+      \strng{authorbibnamehash}{9c52e605d5eae3487297198d13c73c48}
+      \strng{authornamehash}{9c52e605d5eae3487297198d13c73c48}
+      \strng{authorfullhash}{4bdd014b647c8248e6c52075248bf29f}
+      \strng{authorfullhashraw}{4bdd014b647c8248e6c52075248bf29f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Applied Measurement in Education}
+      \field{number}{3}
+      \field{title}{Developing an automated writing placement system for ESL learners}
+      \field{volume}{31}
+      \field{year}{2018}
+      \field{pages}{251\bibrangedash 267}
+      \range{pages}{17}
+    \endentry
+    \entry{rautio2022design}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b52b8bb20f0ec573371d903e0c3dc97c}{%
+           family={Rautio},
+           familyi={R\bibinitperiod},
+           given={Kasperi},
+           giveni={K\bibinitperiod}}}%
+        {{hash=b64324f3e10d8196663b41b7933ebb8e}{%
+           family={Mäkilä},
+           familyi={M\bibinitperiod},
+           given={Tuomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=bb591dbff831750ec92a780161870c0e}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Seppo},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{693df86507d607be378d4e4adf1ead02}
+      \strng{fullhash}{693df86507d607be378d4e4adf1ead02}
+      \strng{fullhashraw}{693df86507d607be378d4e4adf1ead02}
+      \strng{bibnamehash}{693df86507d607be378d4e4adf1ead02}
+      \strng{authorbibnamehash}{693df86507d607be378d4e4adf1ead02}
+      \strng{authornamehash}{693df86507d607be378d4e4adf1ead02}
+      \strng{authorfullhash}{693df86507d607be378d4e4adf1ead02}
+      \strng{authorfullhashraw}{693df86507d607be378d4e4adf1ead02}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Master of Science in Technology Thesis, University of Turku, Department of Computing}
+      \field{title}{Design and implementation of a web application for practising internet reading skills}
+      \field{year}{2022}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

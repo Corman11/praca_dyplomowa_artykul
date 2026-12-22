@@ -1,0 +1,316 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage[backend=biber, style=numeric, sorting=none]{biblatex}
+\addbibresource{sample.bib} 
+\usepackage{booktabs} 
+\usepackage{tabularx}
+\usepackage{url}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\lstset{
+	language=Java,
+	basicstyle=\ttfamily\small,
+	keywordstyle=\color{blue},
+	commentstyle=\color{gray},
+	stringstyle=\color{red},
+	numbers=left,
+	numberstyle=\tiny,
+	stepnumber=1,
+	numbersep=10pt,
+	frame=single,
+	breaklines=true,
+	showstringspaces=false
+}
+
+\begin{document}
+	
+	\begin{titlepage}
+		
+		\begin{figure}
+			\includegraphics[width=0.7\linewidth]{../PBS_WTIiE}
+			\label{fig:pbswtiie2}
+		\end{figure}
+				\vspace{2.5cm}
+
+		{\Large \textbf{PRACA DYPLOMOWA INŻYNIERSKA
+				na kierunku Informatyka Stosowana
+		}} \\ 
+
+
+		\vspace{2cm}
+		
+		
+		\begin{minipage}[t]{0.9\textwidth}
+
+
+			{\Large \textbf{Złożony projekt forum dla Klubu Rowerowego, oparty na technologiach React i Spring.}} \\
+			\vspace{1cm}
+
+			{\Large \textbf{Forum design for an cyclist club, using React and Spring technologies.}} \\
+		\end{minipage}
+		
+		\vspace{2cm}
+		
+		\begin{flushleft}
+			\large
+		 \textbf{Arkadiusz Cieszyśki} \\ 
+		 \textbf{122321} \\
+
+
+			
+			\vspace{1cm}
+					
+			Promotor: \textbf{Doktor Inżynier, Marcin Szczegielniak}
+		\end{flushleft}
+		
+		\vspace{1cm}
+		
+	
+		\vfill
+		
+		{\large Bydgoszcz, czerwiec, 2026} 
+		
+	\end{titlepage}
+	
+	
+% --- SPIS TREŚCI ---
+
+\tableofcontents
+\newpage
+
+% Rozdziały
+
+\chapter{Wstęp}
+
+Piszę pracę dla Politechniki Bydgoskiej. Na rysunku \ref{fig:pbswtiie} przedstawiono logo uczelni.
+
+W dzisiejszych czasach nową domunijącą technologią w projektowaniu aplikacji webowych jest technologia SPA, w której aplikacja opiera się na reaktywnym interfejsie użytkownika pobierającym potrzebne zasoby i wyświetlającym interfejs dynamicznie bez potrzeby odświeżania przeglądarki\cite{raul2025react}, w takim środowisku jednym z lepszych wyborów jest język React {\cite{hayward2016react}}. To styl projektowania stron oparty na złoozonych frameworkach \cite{bertoli2017react,scott2015spa}. Technologia Spring Boot jest często wykorzystywana do budowy skalowalnych aplikacji edukacyjnych \cite{li2024design,Song2014/03,mahajan2016usage}.
+Automatyczna ocena wypracowań stanowi ważny obszar badań w dziedzinie przetwarzania języka naturalnego i pozwala na efektywe nauczanie \cite{weigle2013english,yannakoudakis2018developing,rautio2022design}.
+
+
+\chapter{Analiza Rynkowa}
+
+\section{Wstęp}
+- Na rynku jest duży wybór aplikacji stworzonych z myślą o rowerzystach, z tyhc przeznaczonych dla 
+- Należy zaznaczyc że duża część tyhc apliakacji opiera sie na płatnym modelu biznesowym i blokuje swoje bardzien zaawansowane funkcjonalności za paywall, co także omówie w tym rozdziale
+
+
+
+\section{Strava - Aplikacja dla Sportowców}
+
+Zaawansowane  dla doświadczonych sportowców
+
+- Mały charakter społecznościowy
+
+\section{Tommot - Aplikacja dla Sportowców}
+
+\section{Strava - Aplikacja dla Sportowców}
+
+\section{Strava - Aplikacja dla Sportowców}
+
+\section{A moja aplikacja?}
+
+
+\chapter{Przegląd literatury}
+
+
+\begin{table}[H]
+	\centering
+	\caption{Analiza rynkowa aplikacji dla klubów rowerowych}
+	\begin{tabularx}{\textwidth}{|p{3cm}|X|X|}
+		\hline
+		\textbf{Aplikacja} & \textbf{Opis} & \textbf{Główne wady aplikacji} \\
+		\hline
+		
+		Strava \\
+	& Aplikacja z szerowkim zakresem możliwośc dla sportowców, z możliwością tworzenia tras i szlaków oraz pozwalająca na zarządzanie klubem sportowym 
+		& Aplikajca dostosowana do szerokiej grupy sportowców, nie skupiająca sie na rowerzystach. \\
+		\hline
+		
+
+		
+		Komoot \\
+		& Serwis pozwalający na tworzenie i planowanie tra dla rowerzystów
+		& Aplikacja posiada mało funkcji potrzebnych do zarządzania klubem rowerowym.\\
+		\hline
+		
+	
+		
+	\end{tabularx}
+\end{table}
+
+
+\chapter{Funkcjonalności aplikacji}
+\section{Architektura apliakcji}
+\section{Bezpieczeństwo aplikacji}
+- Apliakcja SPA - oparata na tokenach sesji, mam bezpieczeństwo oparte na 2 tokenach, JWT i token uwierzytelniajacy, token JWT cechuje się krotkim okresem, natomiast token odswiezania jest aktualny znacznie dluzej, taka implementacja zabezpieczenia, oprata na zasadzie OAUTH 2.0 pozwala chronic konto przed niepoządanymi działaniami ze strony oszustwo
+- należy zaznaczyc ze to rotacja bezstanowa
+
+\section{Element Społecznościowy}
+
+
+\section{Bezpieczeństwo aplikacji}
+
+
+\chapter{Metodyka i narzędzia badawcze}
+
+\section{Opis i źródło danych}
+Opis Aplikacji:
+ Aplikacja będzie forum internetowym dla rowerzystów zawierającym moderację, oraz interfejs dla użytkownika. Główną cechą aplikacji będzie integracja z google maps, dzięki czemu użytkownicy będą mieli możliwość tworzyć i postowąc trasy swoich ścieżek. Użytkownicy będą mogli oceniać różne szlaki i organizować na nich meetup'y. Do forum będzie dołączona aplikacja pozwalająca rowerzystom na udostępnianie lokalizacji przez google maps w celu zapisanie swojej trasy i zapostowania jej na forum. Trasy rowerowe będą ocenianie przez użytkowników, widoczny będzie ranking najlepszych tras oraz możliwość organizowania spotkań dla rowerzystów na wybranym szlaku.
+
+		\vspace{0.5cm}
+Zbiór danych - Oparty na MySql - Obsłubiwany w Spring Boot
+\begin{itemize}
+\item- Użytkownik - dane konta, informacje o wpisach, trasy stworzone przez użytkownika
+\item- Trasa - Długość, lokalizacja, data publikacji
+\item- Wpis na forum - Treść, nazwa użytkownika, data publikacji
+\item- Komentarz - Treść, nazwa użytkownika, data publikacji
+\end{itemize}
+
+
+
+\section{Wybór technologii i architektura}
+
+\begin{itemize}
+\item FrontEnd aplikacji:
+- React - Jest to złożona biblioteka JavaScript idealnie nadająca się do nowoczesnych aplikacji webowych pozwalająca na zaprojektowanie Single-Page Application.
+\item	Backend:
+Spring Boot - Technologia w języku Java, do stworzenia szybko działającego systemu CRUD 
+\item Baza Danych - DO przechowywania danyh mykorzystam baze MySQL, to nowczesny i sprawnie działający framework
+\item Technologie Open-Source: OpenStreetMap API, OpenRouteService API, GraphHopper API
+\end{itemize}
+
+\begin{figure}[H]
+	\centering
+	\caption{}
+	\includegraphics[width=0.7\linewidth]{Wykres_praca_dyplomowa}
+	\label{fig:wykres}
+	
+\end{figure}
+
+\section{Planowane złożone funkcje aplikacji}
+\begin{enumerate}
+\item Wykorzystanie bibliotek open-source typu OpenStreetMap API, GraphHopper API i OpenRouteService API   oraz połaczenie tego z 
+
+\item Moduł mapowy aplikacji będzie wykorzystywał dane kartograficzne udostępniane przez OpenStreetMap.  Dopuszcza się alternatywnie wykorzystanie  Mapbox  lub Google Maps API. W celu realizacji funkcji wyznaczania tras, obliczania długości przejazdu oraz analizy przebiegu tras planowane jest wykorzystanie usług OpenRouteService API lub GraphHopper API. 
+
+\item Implementacja złożonego algorytmu oferujacego rekomendacje szlaków rowerowych dla użytkownika na podstawie wczesniej odbytych szlaków
+\end{enumerate}
+
+
+\section{Planowane metryki oceny działania aplikacji}
+
+\begin{enumerate}
+\item Ocena podstawowej funkcjonalności aplikacji - Test współgrania biblioteki API z danymi mapy z technologią FronEnd aplikacji
+\item  Testy działania systemu rejestrowania i logowania użytkowników oraz testy poprawnego działąnia panelu administratora
+\item  Ocena działania algorytmu rekoemndacji: Porównianierekomendowanych tras z historią dotychczasowych szlaków wybranych przez uzytkownika
+\item  Testy poprawnego działania kalendarza spotkań klubowych - Test na testowych datach aby sprawdzić czy aplikacja działająca na serwerze poprawnie monitoruje aktualną datę
+\end{enumerate}
+
+Przykładową metryką wydajności będzie średni czas odpowiedzi systemu:
+
+\begin{equation}
+	T_{avg} = \frac{\sum_{i=1}^{n} T_i}{n}
+\end{equation}
+
+gdzie:
+
+\begin{itemize}
+	\item $T_i$ -- czas realizacji pojedynczego żądania,
+	\item $n$ -- liczba wykonanych pomiarów.
+\end{itemize}
+
+Dla systemu rekomendacji tras zastosowana zostanie metryka Precision:
+
+\begin{equation}
+	Precision = \frac{TP}{TP + FP}
+\end{equation}
+
+gdzie:
+
+\begin{itemize}
+	\item $TP$ -- liczba poprawnie zarekomendowanych tras,
+	\item $FP$ -- liczba błędnie zarekomendowanych tras.
+\end{itemize}
+
+\chapter{Ekperyment i wyniki}
+
+\begin{figure}[H]
+	\centering
+	\caption{}
+	\includegraphics[width=0.7\linewidth]{PBS_WTIiE}
+	\label{fig:pbswtiie}
+
+\end{figure}
+\FloatBarrier
+	
+\section{Dowód zatwierdzenia tematu w APD}
+
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.7\linewidth]{"../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński"}
+		\caption{}
+		\label{fig:tematapdarkadiuszcieszynski}
+	\end{figure}
+
+\section{Architektura Klas w Projekcie}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.7\linewidth]{klasy_praca_dyplomowa.drawio}
+		\caption{}
+		\label{fig:klasypracadyplomowa}
+	\end{figure}
+	
+
+\section{Przykładowa encja z bazy danych w kodzie Spring Boot}
+```latex
+\begin{lstlisting}[caption={Klasa encji User}, label={lst:user-entity}]
+	package org.example.backend_praca_dyplomowa.Entity;
+	
+	import jakarta.persistence.Entity;
+	import jakarta.persistence.GeneratedValue;
+	import jakarta.persistence.GenerationType;
+	import jakarta.persistence.Id;
+	import lombok.Getter;
+	import lombok.Setter;
+	
+	@Setter
+	@Getter
+	@Entity
+	public class User {
+		
+		@Id
+		@GeneratedValue(strategy = GenerationType.IDENTITY)
+		private Long id;
+		
+		private String username;
+		private String password;
+		private String role;
+		
+		// Getters and setters
+	}
+\end{lstlisting}
+```
+
+
+Wzór na RMSE:
+\begin{equation}
+	\sqrt{\sum\limits_{i=1}^N} \frac{(\hat{y_i}-y_i)^2}{n}
+\end{equation}
+
+\chapter{Podsumowanie}
+Planowane Kamienie milowe w projekcie:
+\begin{enumerate} \item \textbf{Sierpień--wrzesień} -- zaprojektowanie logiki kont użytkowników oraz stworzenie systemu umożliwiającego tworzenie i planowanie spotkań klubowych. \item \textbf{Październik--grudzień} -- zaprojektowanie mechanizmu tworzenia tras rowerowych przez użytkowników oraz przygotowanie spójnego i czytelnego interfejsu użytkownika. \item \textbf{Styczeń} -- implementacja dodatkowych funkcjonalności oraz dopracowanie istniejących elementów aplikacji pod względem funkcjonalnym i wizualnym. \end{enumerate} Przyjęty podział na etapy pozwala na stopniową realizację kolejnych funkcjonalności systemu, rozpoczynając od podstawowych mechanizmów związanych z obsługą użytkowników i organizacją spotkań, a następnie rozwijając aplikację o funkcje związane z planowaniem tras rowerowych i dodatkowymi możliwościami systemu.
+% --- bibliografia ---
+\newpage
+\printbibliography[title={Bibliografia}]
+\end{document}
