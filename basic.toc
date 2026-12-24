@@ -1,19 +1,30 @@
 \babel@toc {polish}{}\relax 
 \contentsline {chapter}{\numberline {1}Wstęp}{2}{}%
+\contentsline {section}{\numberline {1.1}Wykorzystane technologie}{2}{}%
 \contentsline {chapter}{\numberline {2}Analiza Rynkowa}{3}{}%
 \contentsline {section}{\numberline {2.1}Wstęp}{3}{}%
 \contentsline {section}{\numberline {2.2}Strava - Aplikacja dla Sportowców}{3}{}%
-\contentsline {section}{\numberline {2.3}Tommot - Aplikacja dla Sportowców}{3}{}%
-\contentsline {section}{\numberline {2.4}Strava - Aplikacja dla Sportowców}{3}{}%
-\contentsline {section}{\numberline {2.5}Strava - Aplikacja dla Sportowców}{3}{}%
-\contentsline {chapter}{\numberline {3}Przegląd literatury}{4}{}%
-\contentsline {chapter}{\numberline {4}Metodyka i narzędzia badawcze}{5}{}%
-\contentsline {section}{\numberline {4.1}Opis i źródło danych}{5}{}%
-\contentsline {section}{\numberline {4.2}Wybór technologii i architektura}{5}{}%
-\contentsline {section}{\numberline {4.3}Planowane złożone funkcje aplikacji}{6}{}%
-\contentsline {section}{\numberline {4.4}Planowane metryki oceny działania aplikacji}{6}{}%
-\contentsline {chapter}{\numberline {5}Ekperyment i wyniki}{8}{}%
-\contentsline {section}{\numberline {5.1}Dowód zatwierdzenia tematu w APD}{9}{}%
-\contentsline {section}{\numberline {5.2}Architektura Klas w Projekcie}{10}{}%
-\contentsline {section}{\numberline {5.3}Przykładowa encja z bazy danych w kodzie Spring Boot}{10}{}%
-\contentsline {chapter}{\numberline {6}Podsumowanie}{12}{}%
+\contentsline {section}{\numberline {2.3}Tommot - Aplikacja dla Sportowców}{4}{}%
+\contentsline {section}{\numberline {2.4}Bikemap - Aplikacja dla Sportowców}{5}{}%
+\contentsline {section}{\numberline {2.5}Strava - Aplikacja dla Sportowców}{6}{}%
+\contentsline {section}{\numberline {2.6}A moja aplikacja?}{7}{}%
+\contentsline {chapter}{\numberline {3}Funkcjonalności aplikacji}{8}{}%
+\contentsline {section}{\numberline {3.1}Architektura apliakcji}{9}{}%
+\contentsline {subsection}{\numberline {3.1.1}Bezpieczeństwo i zabezpieczeia}{9}{}%
+\contentsline {section}{\numberline {3.2}Tworzenie nowej zawartości - kontrybucja do społeczności}{10}{}%
+\contentsline {section}{\numberline {3.3}Element Społecznościowy}{11}{}%
+\contentsline {section}{\numberline {3.4}Funkcje Quality of Life (QoL}{12}{}%
+\contentsline {chapter}{\numberline {4}Testy Aplikacji}{13}{}%
+\contentsline {section}{\numberline {4.1}Testy jednostkowe}{13}{}%
+\contentsline {section}{\numberline {4.2}Testy użyteczności przez użytkowników}{14}{}%
+\contentsline {chapter}{\numberline {5}Przegląd literatury}{15}{}%
+\contentsline {chapter}{\numberline {6}Metodyka i narzędzia badawcze}{16}{}%
+\contentsline {section}{\numberline {6.1}Opis i źródło danych}{16}{}%
+\contentsline {section}{\numberline {6.2}Wybór technologii i architektura}{16}{}%
+\contentsline {section}{\numberline {6.3}Planowane złożone funkcje aplikacji}{17}{}%
+\contentsline {section}{\numberline {6.4}Planowane metryki oceny działania aplikacji}{17}{}%
+\contentsline {chapter}{\numberline {7}Ekperyment i wyniki}{19}{}%
+\contentsline {section}{\numberline {7.1}Dowód zatwierdzenia tematu w APD}{20}{}%
+\contentsline {section}{\numberline {7.2}Architektura Klas w Projekcie}{21}{}%
+\contentsline {section}{\numberline {7.3}Przykładowa encja z bazy danych w kodzie Spring Boot}{21}{}%
+\contentsline {chapter}{\numberline {8}Podsumowanie}{23}{}%

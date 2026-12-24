@@ -2376,12 +2376,6 @@
     <bcf:citekey order="2" intorder="1">hayward2016react</bcf:citekey>
     <bcf:citekey order="3" intorder="1">bertoli2017react</bcf:citekey>
     <bcf:citekey order="3" intorder="2">scott2015spa</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">li2024design</bcf:citekey>
-    <bcf:citekey order="4" intorder="2">Song2014/03</bcf:citekey>
-    <bcf:citekey order="4" intorder="3">mahajan2016usage</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">weigle2013english</bcf:citekey>
-    <bcf:citekey order="5" intorder="2">yannakoudakis2018developing</bcf:citekey>
-    <bcf:citekey order="5" intorder="3">rautio2022design</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">
