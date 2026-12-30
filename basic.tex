@@ -16,19 +16,38 @@
 \usepackage{listings}
 \usepackage{xcolor}
 
-\lstset{
-	language=Java,
-	basicstyle=\ttfamily\small,
+\usepackage{listings}
+\usepackage{xcolor}
+
+
+\lstdefinestyle{javascript}{
+	language=JavaScript,
+	basicstyle=\ttfamily\footnotesize,
 	keywordstyle=\color{blue},
 	commentstyle=\color{gray},
 	stringstyle=\color{red},
 	numbers=left,
-	numberstyle=\tiny,
-	stepnumber=1,
-	numbersep=10pt,
+	numberstyle=\tiny\color{gray},
 	frame=single,
 	breaklines=true,
-	showstringspaces=false
+	showstringspaces=false,
+	tabsize=4,
+	captionpos=b
+}
+
+\lstdefinestyle{java}{
+	language=Java,
+	basicstyle=\ttfamily\footnotesize,
+	keywordstyle=\color{blue},
+	commentstyle=\color{gray},
+	stringstyle=\color{red},
+	numbers=left,
+	numberstyle=\tiny\color{gray},
+	frame=single,
+	breaklines=true,
+	showstringspaces=false,
+	tabsize=4,
+	captionpos=b
 }
 
 \begin{document}
@@ -92,117 +111,226 @@
 \chapter{Wstęp}
 
 
-**we wstępie troche bardziej sie rozpisać
 
-- Cel i zakres pracy.
-- Opis problemu.
-- Motywacja do realizacji projektu.
+Celem projektu jest zaprojektowanie apliakcji dla rowerzystkow wspierajacej aktywność fizyczną i pozwalajacy na tworzenie interaktywnych szlaków przez zorganizowana społeczność rowerzystów,
+aplikacja umożliwia na wspieranie turystyki rowerowej, rowerzyści chcący obrac dany szlak mogą bazować się na wiedzy innych użytkowników, dzielących swoja wiedza na temat terenu i o  optymalnych sciezkach przez tereny gęsto zalesione lub nie dotknięte przez cywilicacją, apliakcja ma byc uproszczoną w pełni darmową alternatywą dla istniejących rozwiazań rynkowych pozwalającą niedzielnych rowerzystom tworzyć nową zawartość do globalnej bazy danych aplikacji, oraz dodatkowo rozwiajać aspekt społęcznościowy poprzez możliwość tworzenia spotkań z innyi rowerzystami, pozwalającymmi na umawianie spotkań na szlakach. Jak wskazuje artykuł  \cite{Nelson02012021}, dane tworzone i pozyskiwane przez rowerzystów stanowią ważną bazę wiedzy i mogą byc przydatne w badaniach nad infrastrukturą rowerową, oraz pomagają dobierać odpowiednie trasy 
 
-Piszę pracę dla Politechniki Bydgoskiej. Na rysunku \ref{fig:pbswtiie} przedstawiono logo uczelni.
+Aplikacja implementuje nowoczesne rozwiązania dla aplikacji webowych. Posiada interfejs typu SPA, dzięki czemu użytkownik nie musi odświeżać strony przy każdej wykonanej akcji, Apliakcja ma zaprojektowany iterfejs dostosowany zarówno do ekranów laptopa lub komputera jak i do mniejszych ekranów telefonów
 
-W dzisiejszych czasach nową domunijącą technologią w projektowaniu aplikacji webowych jest technologia SPA, w której aplikacja opiera się na reaktywnym interfejsie użytkownika pobierającym potrzebne zasoby i wyświetlającym interfejs dynamicznie bez potrzeby odświeżania przeglądarki\cite{raul2025react}, w takim środowisku jednym z lepszych wyborów jest język React {\cite{hayward2016react}. To styl projektowania stron oparty na złoozonych frameworkach \cite{bertoli2017react,scott2015spa}.ing,rautio2022design}.
-Gowneym tematem mojej pracy jest aplikacja wszpierająca tworzenie zawartości tereneowaje przez społecznośc,
-- aplikacje internetowe oferują dowolnośc w wyokrzystanym urządzeniu osobistym
-
-- Nowoczesnym standardem sa aplikacje reaktywne typu SPA(Single Page application)
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/wstęp_zdj1"}
+	\caption{Szlaki są ważnym elementem aktywności na świeżym powietrzu i turystyki}
+	\label{fig:intro_zdj1}
+\end{figure}
 
 
 
 \section{Wykorzystane technologie}
 
-Sprign boot
-- System do obsługi danyhc i wykonywania złożonyhc operacji 
-- Jest to framework oparty na języku Java
--  
+Projektowana aplikacja została oparta na architekturze
+klient--serwer, która umożliwia rozdzielenie warstwy
+prezentacji od logiki biznesowej oraz warstwy dostępu
+do danych. Do implementacji systemu wykorzystano
+technologie Spring Boot, React oraz PostgreSQL.
+Komunikacja pomiędzy aplikacją kliencką a serwerem
+odbywa się za pośrednictwem interfejsu REST API.
 
-React
-Jężyk do projektowania frontend
-- Reaktwny reaguje w czasie rzecywistym
-- oparty na jęyku javascript
 
-PostgreSQL - 
-- Język relacyjny dla bazy danych SLQ
 
 
 \chapter{Analiza Rynkowa}
 
 \section{Wstęp}
-- Na rynku jest duży wybór aplikacji stworzonych z myślą o rowerzystach, z tyhc przeznaczonych dla casuali lol
-- Należy zaznaczyc że duża część tyhc apliakacji opiera sie na płatnym modelu biznesowym i blokuje swoje bardzien zaawansowane funkcjonalności za paywall, co także omówie w tym rozdziale,
-- Aplikacje mozna  odmienic od tych dla sportowców chcących poróWnać i poprawiac swe osiąg o po apliakcje dla zwykłych użytkowników rekreacyjne
-=-podobnie jak do pracy inżynierskeij prace posiadaja wersje na komputer i na telefon
-
-
+- Na rynku jest duży wybór aplikacji stworzonych z myślą o rowerzystach, od tych dla sportowców po programy projektowane z myśla o rekreacyjnym uzytkowaniu. Należy zazanczyć, że w wsród aplikacji można znaleść wspolny aspekt jakim jest model biznesowy oparty o płatne konto premium, blokujące większość funkcji dla darmowych kont. Często są to takie funkjonalności jak tworzenie szlaków lub obieranie danego szlaku przez GPS. Standarmen w tych wszystkich rozwązaniach jest oferowanie bazy gotowych tras do przeglądu, oraz funkcjonalnośc korzystania z GPS
 
 \section{Strava - Aplikacja dla Sportowców}
 
-Zaawansowane  dla doświadczonych sportowców
+Apliakcja stworozna w 2009 przez Marka Gaine i Michael HotvaTh, projektowana z myśla wszelskij  maści sportowcach chccacych śledzic swoje wyniki, nie robiona z myślą tylko o rowerzystach, oferuje także statystyki i zawartość dla biegaczy i ludzi chcących obierać szlaki pieszo
 
-- Mały charakter społecznościowy
-- Apliakcja ma charakter mocno premiim wiele funcjonalności w tym tworzenie i udostępnianie map
-- Charakter aaplikacji jest bardziej ogólny 
+Przez swój charakter sportowy apiakcja mocno skupia się na statystykach takich jak średnia prędkośc, czas pokonania szlaku lub zmiany w wysokości położenia. 
 
-
-\newpage
-
-\section{Tommot - Aplikacja dla Sportowców}
-
-\newpage
-
-\section{Bikemap - Aplikacja dla Sportowców}
+Najlepiej widać jak apliakcja jest tworzona z myślą o zaangażowanych sportowcach, przez to, że wieszkośc swoich zaawansaowanych funkcji jest dostępna tylko za pośrednictwem konta premium, w tych tworzenie własnych autorskich tras.
 
 
 
-- Njabardziej zbliżona do prezentowanego przez zemnei rozwiazana 
 
-\newpage
-\section{Strava - Aplikacja dla Sportowców}
-\newpage
+\section{Alltrails - Rozbudowana Społeczność i Szlaki Turystyczne}
+
+Alltraisl zostało załone w 2010 przez Russell Cook
+
+Apliakcja skuoia sie na oferowaniu ogromnej bazy szlaków na łonie natury i w centrach turystycznych. Serwis rekomenduje użytkownikowi szlaki na podstawie jego lokalizacji, w każdym szlkau można podejrzeć jego trasę na interaktywnej mapie, przejrzeć zdjęcia ze szlaku oraz opinie użytkowników.
+
+Serwis ma dośc ograniczone funkcje, jeśli chodzi o kontrybucję uzytkownikow, aplikacja nie oferuje także możliwość ogranizowania wspolnych wycieczek z innymi użytkowinkami, natowmiast użytkownicy maja możliwość dzielenia sie relacjami ze swoich podróży 
+
+
+\section{Kommot - Najbardziej zbliżony przykład do mojej aplikacji}
+
+
+
+- Njabardziej zbliżona do pracy inzYnierskiej Niemiecka apliacja utworzona w 2013 roku, 
+
+Pozwala na tworzenie prywatnych szlaków dla uzytkownika i organizowanie do utworzonych szlaków wycieczek dla społeczności, oferuje rozbudowany edytor szlaków pozwalający ustawiac punkty przez które ma przechodzic dany szlak.
+
+Posiada także najbardziej przystepny i intuicyjny dla nowego uzytkownika elemet społęcznościowy jakim jest tworzenie wspolnych spotkań dla utworzonych szlaków
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.9\linewidth]{"./inżynierka_zdjecia/kommot_1"}
+	\caption{Tworzenie nowej trasy w aplikacji Kommot - Przykład}
+	\label{fig:Kommot}
+\end{figure}
+
+
+\section{Wnioski}
+
+Analizowane powyzej apliakjcie posiadają rozbudowany GPS i możliwość iprzeglądania posiadanej zawartośći, jednak na widocznyhc przyklądach widizmy, że wiele finkcji dla uzytkownikow jest zablokowanyuch za modelem premium, albo ograniczona w jakims stopniu
+
+
+AAAAAAAa to poprawić w środę...
+\begin{table}[H]
+	\centering
+	\caption{Porównanie funkcjonalności analizowanych aplikacji}
+	\label{tab:porownanie_aplikacji}
+	\small
+	\renewcommand{\arraystretch}{1.3}
+	\begin{tabularx}{\textwidth}{
+			>{\raggedright\arraybackslash}p{3.4cm}
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+			>{\centering\arraybackslash}X
+		}
+		\toprule
+		\textbf{Funkcjonalność} &
+		\textbf{Strava} &
+		\textbf{AllTrails} &
+		\textbf{Komoot} &
+		\textbf{Projektowana aplikacja} \\
+		\midrule
+		Przeglądanie gotowych tras
+		& Tak & Tak & Tak & Tak \\
+		
+		Tworzenie własnych tras
+		& Tak* & Tak* & Tak & Tak \\
+		
+		Wyznaczanie trasy na mapie
+		& Tak* & Tak* & Tak & Tak \\
+		
+		Rejestrowanie aktywności GPS
+		& Tak & Tak & Tak & Nie / do realizacji \\
+		
+		Przeglądanie zdjęć użytkowników
+		& Tak & Tak & Tak & Tak \\
+		
+		Ocenianie i opiniowanie tras
+		& Tak* & Tak & Tak* & Tak \\
+		
+		Organizowanie wspólnych wycieczek
+		& Tak* & Ograniczone & Tak & Tak \\
+		
+		Funkcje społecznościowe
+		& Tak & Tak & Tak & Tak \\
+		
+		Dostęp do podstawowych funkcji bez opłat
+		& Tak & Tak & Tak & Tak \\
+		\bottomrule
+	\end{tabularx}
+	
+	\vspace{2mm}
+	\begin{minipage}{\textwidth}
+		\footnotesize
+		* Dostępność lub zakres funkcjonalności może zależeć od
+		rodzaju konta, subskrypcji lub konkretnego sposobu korzystania
+		z aplikacji.
+		
+		Źródło: opracowanie własne na podstawie analizy funkcjonalności
+		poszczególnych aplikacji.
+	\end{minipage}
+\end{table}
+
+
 
 \section{A moja aplikacja?}
 
-Celem mojej apliakcji jest stworzenie prostego i przystępnego serwisu dla społeczności rowerzytów do dzielenia się zawartością,
-- przystepny i prosty interfejs gdzie znajomi mogą uwawiać sie na wspolne spotkania na danym szlau
-- wedle możliwości aplikacja oferuje swoje funkcjonalności w pełni za darmo, restownośc opierała by sie na wykorzytaniu adsense
+Celem mojej apliakcji jest stworzenie prostego i przystępnego serwisu dla społeczności rowerzytów do dzielenia się zawartością, 
+- Moje rozwiązanie oferuje bardziej uproszczony i intuicyjny interfejs dla uzytkownika, pozwalajacy na kontrybucje do zawartosci społeczności 
+- przystepny i prosty interfejs gdzie znajomi mogą uwawiać sie na wspolne spotkania na wybranym szlaku
+- wedle możliwości aplikacja oferuje swoje funkcjonalności w pełni za darmo, restownośc opierała by się na reklamach, architekturea serwisu przemyślana głownie z myślą o małej społeczności
 - celem architektury apliakcji jest zminimalizowanie kosztow utrzymania aby moc zapewnic w miare rentowny system ktory bedie mogl zapewnic za daarmo funckje często blokowane przez konkurencję za modelem premium
 
 
 
 
 
-
-\begin{table}[H]
-	\centering
-	\caption{Analiza rynkowa aplikacji dla klubów rowerowych}
-	\begin{tabularx}{\textwidth}{|p{3cm}|X|X|}
-		\hline
-		\textbf{Aplikacja} & \textbf{Opis} & \textbf{Główne wady aplikacji} \\
-		\hline
-		
-		Strava \\
-	& Aplikacja z szerowkim zakresem możliwośc dla sportowców, z możliwością tworzenia tras i szlaków oraz pozwalająca na zarządzanie klubem sportowym 
-		& Aplikajca dostosowana do szerokiej grupy sportowców, nie skupiająca sie na rowerzystach. \\
-		\hline
-		
-
-		
-		Komoot \\
-		& Serwis pozwalający na tworzenie i planowanie tra dla rowerzystów
-		& Aplikacja posiada mało funkcji potrzebnych do zarządzania klubem rowerowym.\\
-		\hline
-		
-	
-		
-	\end{tabularx}
-\end{table}
-
-
 \chapter{Funkcjonalności aplikacji}
 
-\newpage
+\section{Wymagania funkcjonalne}
+Apliakcję dzieli się na dwa osobne części
+Panel administratora- w ktorym pracownik zarządza spolecznością i zawartością serwisu, administrator musi miec takie dostepne funkcje jak:
+\begin{itemize}
+	\item Zarządzanie kontami uzytkowników - Zawieszanie, Usuwanie problematycznych użytkowników,
+	\item Publikowanie powiadomien globalnych, wyswietlanych wszystkim użytkownikom,
+	\item Zarządzanie tręścią wyświetlaną na stronie, decydowanie, czy zdjęcia dodane przez użytkowników są adekwatne do publicznej aplikacji,
+	\item Moderacja opinii użytkowników, usuwanie niekulturalnej treści,
+	\item Publikowanie powiadomien globalnych, wyswietlanych wszystkim użytkownikom,
+	\item Dostep do wszyskich szlaków, z możliwością usuwania niepożądancyh tras rowerowych mających obraźliwą treść, lub bensensownie zaprojektowane szlaki turystyczne
+\end{itemize}
+
+Panel użytkownika, któremu są udostępnione takie funkcje jak:
+\begin{itemize}
+	\item Przeglądanie powiadomien od administracji,
+	\item Przeglądanie szlaków stworzonych przez innych uzytkowników,
+	\item Możliwość wystawienia każdemu szlakowi opinii i oceny,
+	\item Możliwość przejechania się trasą, z działającą lokalizacją GPS pokazującą aktualną pozycję rowerzysty względem szlaku i stały podgląd na szlak,
+	\item Możliwość utworzenia własnego szlaku, z opcją dodania swoich zdjęć dających wstępny podgląd na ciekawe miejsca znajdujące się na przedstawianym szlaku,
+	\item Możliwość wybrania istniejącego szlaku i zaproszenia na niego dowolnej liczby użytkowników, ustalenia daty spotkania i opisu spotkania
+	\item Użytkonik może akceptować zaproszenia innych użytkowników na spotkania, odrzucać zaproszenie, lub w każdej chwili anulować zaplanowane spotkanie
+	
+\end{itemize}
+
+\section{Wymagania niefunkcjonalne}
+
+\begin{itemize}
+	\item Możliwość logowania się do serwisu i rejestracji nowego konta
+	\item Responnsywny intefejs dostosowujący się do urządzeń mobilnych i komputerów
+	\item Zapewienie bezpieczeństwa kontom uzytkowników i funkcjonalnościom administracyjnym,
+
+	
+\end{itemize}
+
+
+
+
 \section{Architektura apliakcji}
 
-Funcjonowanie apliakcjia
+Warstwy aplikacji
+
+Frontend- oparty na Języku React, Pozwala na korzystanie z apliakcji bez konieczności przeładowania całej strony. Tworzy cały interfejs widoczny dla uzytkownika, przez niego wykonywane są zapytania HTTP do warstwy backend.
+
+Backend Spring Boot - Odpowiedzialny za wszystkie operacje związane z bezpieczeństwem serwisu, uwierzytelnianiem kont użytkowników oraz pobieraniem zawartości z bazy danych. Odpowiada także za komunikację z API OpenRouteService, przechowuje wszystkie potrzebne klucze, dzięki temu te są poza zasięgiem uzytkownika.
+
+DataBase PostgreSQL - baza danych - przechowuje calą zawartość, w tym dane o wspólrzędnych utworzonych szlaków jak i o kontach użytkownikków, przekazuję warstwie backend potrzebne dane na rządanie.
+
+OpenROuteService - tworozna przez globalną spolecznośc rozbudowana baza danych typu Open Source udostępniająca dane o szlakach i o trasach z calej mapy ziemi, oferuje darmowe API pozwalające na pobranie danych o o trasach dla ssamochodów, rowerów i wiele innych, obecnie zarządzana przez organizację Heilderberg Institute for GeoInformation Technology.
+
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/architektura_praca"}
+	\caption{Schemat współpracy poszczególnych serwisów w działąniu apliakcji}
+	\label{fig:Architekture}
+\end{figure}
 
 
 
@@ -210,10 +338,198 @@ Funcjonowanie apliakcjia
 \subsection{Bezpieczeństwo i zabezpieczeia}
 
 \subsubsection*{Tokeny sesji, bezpieczeństwo konta uzytkowniak}
-- Apliakcja SPA - oparata na tokenach sesji, mam bezpieczeństwo oparte na 2 tokenach, JWT i token uwierzytelniajacy, token JWT cechuje się krotkim okresem, natomiast token odswiezania jest aktualny znacznie dluzej, taka implementacja zabezpieczenia, oprata na zasadzie OAUTH 2.0 pozwala chronic konto przed niepoządanymi działaniami ze strony oszustwo
-- należy zaznaczyc ze to rotacja bezstanowa
+- Apliakcja SPA - oparata na tokenach sesji, mam bezpieczeństwo oparte na 2 tokenach, JWT i token uwierzytelniajacy, token JWT cechuje się krotkim okresem w przypadku pracy inżynierkiej 5 minut, natomiast token odswiezania jest aktualny znacznie dluzej (W aplikacji jego okres ważności to 7 dni), taka implementacja zabezpieczenia, oprata na zasadzie OAUTH 2.0 pozwala chronic konto przed niepoządanymi działaniami ze strony oszustów, którym udało się przejąc token JWT dla przeznaczony dla uzytkownika lub administratora i wykorzystac go do wykonywania nieporządanych i niebezpiecznych operacji w serwisie
+
+
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/rejestrowanie1"}
+		\caption{Widok rejestracji użytkownika}
+		\label{fig:register1}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/logowanie1"}
+		\caption{Widok logowania użytkownika}
+		\label{fig:login1}
+	\end{minipage}
+\end{figure}
+
+
+
+We froneddzie stosuje pierwoszliniową walidację danych, credentiale ktore musi spelnić uzytkowik aby zarejestrować swoje konto wyznaczane prze Regex:
+
+
+
+
+\subsubsection{Rejestracja użytkownika}
+
+Proces rejestracji użytkownika rozpoczyna się od wprowadzenia
+danych za pośrednictwem formularza dostępnego w warstwie
+frontendowej aplikacji.
+
+W warstwie prezentacji zastosowano wstępną walidację danych
+za pomocą wyrażeń regularnych (ang. \textit{Regular Expressions}).
+Mechanizm ten pozwala na sprawdzenie poprawności formatu
+wprowadzanych danych przed ich przesłaniem do serwera.
+
+Walidacji podlegają trzy podstawowe pola formularza
+rejestracyjnego:
+
+\begin{itemize}
+	\item nazwa użytkownika,
+	\item hasło,
+	\item adres poczty elektronicznej.
+\end{itemize}
+
+Wymagania dotyczące formatu poszczególnych pól zostały
+zdefiniowane za pomocą wyrażeń regularnych przedstawionych
+na listingu~\ref{lst:validation}.
+
+\begin{lstlisting}[
+	language=JavaScript,
+	caption={Wyrażenia regularne formularza rejestracyjnego},
+	label={lst:validation}
+	]
+	const usernameRegex = /^[a-zA-Z0-9_]{3,20}$/;
+	
+	const passwordRegex =
+	/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}$/;
+	
+	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+\end{lstlisting}
+
+Po wprowadzeniu danych przez użytkownika formularz
+weryfikuje ich zgodność ze zdefiniowanymi wymaganiami.
+W przypadku wykrycia nieprawidłowości użytkownik otrzymuje
+informację o konieczności poprawienia danych.
+
+Po stronie serwerowej, z wykorzystaniem frameworka
+Spring Boot, zdefiniowano encję reprezentującą konto
+użytkownika w relacyjnej bazie danych PostgreSQL.
+
+Encja zawiera między innymi identyfikator użytkownika,
+nazwę użytkownika, adres e-mail, hasło, datę utworzenia
+konta oraz przypisane role. Dodatkowo przechowywana jest
+informacja o ewentualnym zawieszeniu konta.
+
+Fragment implementacji encji przedstawiono
+na listingu~\ref{lst:user}.
+
+\begin{lstlisting}[
+	language=Java,
+	caption={Encja reprezentująca konto użytkownika},
+	label={lst:user}
+	]
+	@Setter
+	@Getter
+	@NoArgsConstructor
+	@AllArgsConstructor
+	@Entity
+	@Table(name = "users")
+	public class User {
+		
+		@Id
+		@GeneratedValue(strategy = GenerationType.IDENTITY)
+		private Long id;
+		
+		private String name;
+		
+		@Column(nullable = false, unique = true)
+		private String username;
+		
+		@Column(nullable = false, unique = true)
+		private String email;
+		
+		@Column(nullable = false)
+		private String password;
+		
+		@CreationTimestamp
+		@Column(name = "account_creation_date",
+		nullable = false, updatable = false)
+		private LocalDateTime account_creationDate;
+		
+		@ManyToMany(
+		fetch = FetchType.EAGER,
+		cascade = CascadeType.ALL
+		)
+		@JoinTable(
+		name = "users_roles",
+		joinColumns = @JoinColumn(
+		name = "user_id",
+		referencedColumnName = "id"
+		),
+		inverseJoinColumns = @JoinColumn(
+		name = "role_id",
+		referencedColumnName = "id"
+		)
+		)
+		private Set<Role> roles = new HashSet<>();
+		
+		@Column(nullable = true)
+		private Boolean account_suspended = null;
+	}
+\end{lstlisting}
+
+Nowo zarejstrowanemu użytkownikowi domyślnie przydzielana jest rola USER. 
+Po rejestracji uzytkownik zostaje przekierowany do panelu logowania gdzie musi wprowadzić swój login i hasło aby sie zalogować i móc korzystać z aplikacji
+
+ 
 
 \subsubsection*{Walidacja danych - zabezpieczenia i chornienie spojnosci bazy danyhc przez uzYtkownikami}
+
+Wszelkie operacje wykonywane na serwisie czy to przez uzytkownikow czy administrację wymagają przy wykonywaniu zapytania HTTP do aplikacji Sring Boot wymagają przekazanie posiadanego klucza JWT do weryfikacji nadawcy, przy odebraniu zapytania HTTP Spring Security sprawdza spójność klucza JWT, w którym są zawarte zaszyfrowane dane o numerze identyfikacyjnym, loginie, oraz o terminie wygaśnięcia tokenu, zapytania HTTP są rodzielone na te przeznaczone dla uzytkowników i dal administracji, te drugie są przyjmowane tylko, jeśli nadawca ma przypisaną role ROLE_ADMIN
+
+ 
+
+\begin{lstlisting}[
+	language=Java,
+	caption={Przykladowe zapytanie dostepne tylko dla administratora},
+	label={lst:user}
+	]
+ 	@PreAuthorize("hasRole('ADMIN')")
+	@PutMapping("/suspendUser/{id}")
+	public ResponseEntity<String> suspendUser(@PathVariable long id){
+		authService.suspendUser(id);
+		
+		return new ResponseEntity<>(
+		"User suspended successfully",
+		 HttpStatus.OK);
+	
+}
+
+	}
+\end{lstlisting}
+
+
+W celu zapenienia bezpieczeństwa serwisowi i kont użytkownikow każdy token JWT ma krótki termin ważności, kiedy termin się skończy uzytkownik musi pobrać z serwisu Spring Boot nowy, aby dalej mieć możliwość wykonywania operacji w serwisie, jednak backend musi mieć możliwoćś weryfikacji, że to zalogowany uzytkownik prosi o odnowienie tokenu sesji, więc przy logowaniu generowany jest Refresh Key, którego długość życia w pracy wynosi 7 dni,
+
+W przypdaku wygaśnięcia Tokenu JWT, serwis Spring Boot zwróci 401 forbidden, to bedzie sygnał dla warstwy frontendowej w wygaśnieciu tokenu i zostanie wykonane zapytanie /refresh, przekazany zostanie zapisany refresh Token, który nastepnie zostaje zwalidowany w warstwie backend. W przypadku poprawnej walidacji backend wygeneruje nowy refresh token oraz token autoryzacji, a następnie ponownie zostanie wykonane wcześniej zablokowane zapytanie HTTP.
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/jwt_storage"}
+	\caption{Na obrazie widoczny sposób przechowywania tokenów wygenerowanych dla konta}
+	\label{fig:sessionTokens}
+\end{figure}
+
+
 
 \newpage
 \section{Tworzenie nowej zawartości - kontrybucja do społeczności}
@@ -224,8 +540,22 @@ Funcjonowanie apliakcjia
 - Prztępne towrzenie i umówianie sie na spotkania, niedzieleni rowerzysci ocdekuja prostego i przystepnego interfejsu,
 - Uzytkownikom zalezy glownie na czytelnym i prostym umwaianiu sie z innymi uzytkownikami na spotkania
 
--Tworzenie spotaknia
-- Uzytkownik wybiera szlak, otwiera formulazr tworzenia spotkania
+- Użytkownikowi zależy na szybkim i intuicyjnym dostepnie do poszukiwanych danyhc
+
+
+\subsection{Strona główna użytkownika}
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/user_panel_main"}
+	\caption{Na obrazie widoczny sposób przechowywania tokenów wygenerowanych dla konta}
+	\label{fig:userPanelMain}
+\end{figure}
 
 
 \newpage

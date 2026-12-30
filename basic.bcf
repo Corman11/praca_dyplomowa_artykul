@@ -2372,10 +2372,7 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">sample.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-    <bcf:citekey order="1" intorder="1">raul2025react</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">hayward2016react</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">bertoli2017react</bcf:citekey>
-    <bcf:citekey order="3" intorder="2">scott2015spa</bcf:citekey>
+    <bcf:citekey order="1" intorder="1">Nelson02012021</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">
