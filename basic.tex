@@ -96,7 +96,7 @@
 	
 		\vfill
 		
-		{\large Bydgoszcz, czerwiec, 2026} 
+		{\large Bydgoszcz, luty, 2027} 
 		
 	\end{titlepage}
 	
@@ -112,8 +112,8 @@
 
 
 
-Celem projektu jest zaprojektowanie apliakcji dla rowerzystkow wspierajacej aktywność fizyczną i pozwalajacy na tworzenie interaktywnych szlaków przez zorganizowana społeczność rowerzystów,
-aplikacja umożliwia na wspieranie turystyki rowerowej, rowerzyści chcący obrac dany szlak mogą bazować się na wiedzy innych użytkowników, dzielących swoja wiedza na temat terenu i o  optymalnych sciezkach przez tereny gęsto zalesione lub nie dotknięte przez cywilicacją, apliakcja ma byc uproszczoną w pełni darmową alternatywą dla istniejących rozwiazań rynkowych pozwalającą niedzielnych rowerzystom tworzyć nową zawartość do globalnej bazy danych aplikacji, oraz dodatkowo rozwiajać aspekt społęcznościowy poprzez możliwość tworzenia spotkań z innyi rowerzystami, pozwalającymmi na umawianie spotkań na szlakach. Jak wskazuje artykuł  \cite{Nelson02012021}, dane tworzone i pozyskiwane przez rowerzystów stanowią ważną bazę wiedzy i mogą byc przydatne w badaniach nad infrastrukturą rowerową, oraz pomagają dobierać odpowiednie trasy 
+Celem projektu jest zaprojektowanie apliakcji dla rowerzystkow wspierajacej aktywność fizyczną i pozwalajacy na tworzenie interaktywnych szlaków przez zorganizowana społeczność rowerzystów.
+Aplikacja umożliwia na wspieranie turystyki rowerowej, rowerzyści chcący obrac dany szlak mogą bazować się na wiedzy innych użytkowników, dzielących swoja wiedza na temat terenu i o  optymalnych sciezkach przez tereny gęsto zalesione lub nie dotknięte przez cywilicację, aplikacja ma byc uproszczoną w pełni darmową alternatywą dla istniejących rozwiazań rynkowych pozwalającą niedzielnych rowerzystom tworzyć nową zawartość do globalnej bazy danych aplikacji, oraz dodatkowo rozwijać aspekt społecznościowy poprzez możliwość tworzenia spotkań z innymi rowerzystami, pozwalający na umawianie spotkań na szlakach. Jak wskazuje artykuł  \cite{Nelson02012021}, dane tworzone i pozyskiwane przez rowerzystów stanowią ważną bazę wiedzy i mogą byc przydatne w badaniach nad infrastrukturą rowerową, oraz pomagają dobierać odpowiednie trasy na podstawie infomacji przekazanych przez innych użytkowników. 
 
 Aplikacja implementuje nowoczesne rozwiązania dla aplikacji webowych. Posiada interfejs typu SPA, dzięki czemu użytkownik nie musi odświeżać strony przy każdej wykonanej akcji, Apliakcja ma zaprojektowany iterfejs dostosowany zarówno do ekranów laptopa lub komputera jak i do mniejszych ekranów telefonów
 
@@ -140,6 +140,14 @@ technologie Spring Boot, React oraz PostgreSQL.
 Komunikacja pomiędzy aplikacją kliencką a serwerem
 odbywa się za pośrednictwem interfejsu REST API.
 
+Przyjęcie takiego rozwiązania umożliwia niezależne
+rozwijanie poszczególnych warstw aplikacji, bez
+konieczności ingerencji w ich wewnętrzną strukturę.
+Architektura ta ułatwia testowanie, utrzymywanie
+oraz dalszą rozbudowę systemu. Dodatkowo
+zastosowane podejście umożliwia wykorzystanie
+istniejącego interfejsu API przez inne aplikacje
+klienckie, na przykład potencjalną aplikację mobilną.
 
 
 
@@ -168,7 +176,7 @@ Apliakcja skuoia sie na oferowaniu ogromnej bazy szlaków na łonie natury i w c
 Serwis ma dośc ograniczone funkcje, jeśli chodzi o kontrybucję uzytkownikow, aplikacja nie oferuje także możliwość ogranizowania wspolnych wycieczek z innymi użytkowinkami, natowmiast użytkownicy maja możliwość dzielenia sie relacjami ze swoich podróży 
 
 
-\section{Kommot - Najbardziej zbliżony przykład do mojej aplikacji}
+\section{Kommot - Najbardziej zbliżony przykład do tworzonego projektu}
 
 
 
@@ -192,71 +200,10 @@ Posiada także najbardziej przystepny i intuicyjny dla nowego uzytkownika elemet
 Analizowane powyzej apliakjcie posiadają rozbudowany GPS i możliwość iprzeglądania posiadanej zawartośći, jednak na widocznyhc przyklądach widizmy, że wiele finkcji dla uzytkownikow jest zablokowanyuch za modelem premium, albo ograniczona w jakims stopniu
 
 
-AAAAAAAa to poprawić w środę...
-\begin{table}[H]
-	\centering
-	\caption{Porównanie funkcjonalności analizowanych aplikacji}
-	\label{tab:porownanie_aplikacji}
-	\small
-	\renewcommand{\arraystretch}{1.3}
-	\begin{tabularx}{\textwidth}{
-			>{\raggedright\arraybackslash}p{3.4cm}
-			>{\centering\arraybackslash}X
-			>{\centering\arraybackslash}X
-			>{\centering\arraybackslash}X
-			>{\centering\arraybackslash}X
-		}
-		\toprule
-		\textbf{Funkcjonalność} &
-		\textbf{Strava} &
-		\textbf{AllTrails} &
-		\textbf{Komoot} &
-		\textbf{Projektowana aplikacja} \\
-		\midrule
-		Przeglądanie gotowych tras
-		& Tak & Tak & Tak & Tak \\
-		
-		Tworzenie własnych tras
-		& Tak* & Tak* & Tak & Tak \\
-		
-		Wyznaczanie trasy na mapie
-		& Tak* & Tak* & Tak & Tak \\
-		
-		Rejestrowanie aktywności GPS
-		& Tak & Tak & Tak & Nie / do realizacji \\
-		
-		Przeglądanie zdjęć użytkowników
-		& Tak & Tak & Tak & Tak \\
-		
-		Ocenianie i opiniowanie tras
-		& Tak* & Tak & Tak* & Tak \\
-		
-		Organizowanie wspólnych wycieczek
-		& Tak* & Ograniczone & Tak & Tak \\
-		
-		Funkcje społecznościowe
-		& Tak & Tak & Tak & Tak \\
-		
-		Dostęp do podstawowych funkcji bez opłat
-		& Tak & Tak & Tak & Tak \\
-		\bottomrule
-	\end{tabularx}
-	
-	\vspace{2mm}
-	\begin{minipage}{\textwidth}
-		\footnotesize
-		* Dostępność lub zakres funkcjonalności może zależeć od
-		rodzaju konta, subskrypcji lub konkretnego sposobu korzystania
-		z aplikacji.
-		
-		Źródło: opracowanie własne na podstawie analizy funkcjonalności
-		poszczególnych aplikacji.
-	\end{minipage}
-\end{table}
 
 
 
-\section{A moja aplikacja?}
+\section{Praca inżynierska}
 
 Celem mojej apliakcji jest stworzenie prostego i przystępnego serwisu dla społeczności rowerzytów do dzielenia się zawartością, 
 - Moje rozwiązanie oferuje bardziej uproszczony i intuicyjny interfejs dla uzytkownika, pozwalajacy na kontrybucje do zawartosci społeczności 
@@ -286,6 +233,7 @@ Panel użytkownika, któremu są udostępnione takie funkcje jak:
 \begin{itemize}
 	\item Przeglądanie powiadomien od administracji,
 	\item Przeglądanie szlaków stworzonych przez innych uzytkowników,
+	\item Znajdywania pobliskich szlaków w wybranym promieniu na podstawie lokalizacji użytkownika,
 	\item Możliwość wystawienia każdemu szlakowi opinii i oceny,
 	\item Możliwość przejechania się trasą, z działającą lokalizacją GPS pokazującą aktualną pozycję rowerzysty względem szlaku i stały podgląd na szlak,
 	\item Możliwość utworzenia własnego szlaku, z opcją dodania swoich zdjęć dających wstępny podgląd na ciekawe miejsca znajdujące się na przedstawianym szlaku,
@@ -307,7 +255,7 @@ Panel użytkownika, któremu są udostępnione takie funkcje jak:
 
 
 
-\section{Architektura apliakcji}
+\section{Architektura aplikacji}
 
 Warstwy aplikacji
 
@@ -338,7 +286,7 @@ OpenROuteService - tworozna przez globalną spolecznośc rozbudowana baza danych
 \subsection{Bezpieczeństwo i zabezpieczeia}
 
 \subsubsection*{Tokeny sesji, bezpieczeństwo konta uzytkowniak}
-- Apliakcja SPA - oparata na tokenach sesji, mam bezpieczeństwo oparte na 2 tokenach, JWT i token uwierzytelniajacy, token JWT cechuje się krotkim okresem w przypadku pracy inżynierkiej 5 minut, natomiast token odswiezania jest aktualny znacznie dluzej (W aplikacji jego okres ważności to 7 dni), taka implementacja zabezpieczenia, oprata na zasadzie OAUTH 2.0 pozwala chronic konto przed niepoządanymi działaniami ze strony oszustów, którym udało się przejąc token JWT dla przeznaczony dla uzytkownika lub administratora i wykorzystac go do wykonywania nieporządanych i niebezpiecznych operacji w serwisie
+- Apliakcja SPA - oparata na tokenach sesji, mam bezpieczeństwo oparte na 2 tokenach, JWT i token uwierzytelniajacy, token JWT cechuje się krotkim okresem w przypadku pracy inżynierkiej 5 minut, natomiast token odswiezania jest aktualny znacznie dluzej (W aplikacji jego okres ważności to 7 dni), taka implementacja zabezpieczenia, pozwala chronic konto przed niepoządanymi działaniami ze strony oszustów, którym udało się przejąc token JWT dla przeznaczony dla uzytkownika lub administratora i wykorzystac go do wykonywania nieporządanych i niebezpiecznych operacji w serwisie
 
 
 \begin{figure}[H]
@@ -530,10 +478,6 @@ W przypdaku wygaśnięcia Tokenu JWT, serwis Spring Boot zwróci 401 forbidden, 
 \end{figure}
 
 
-
-\newpage
-\section{Tworzenie nowej zawartości - kontrybucja do społeczności}
-
 \newpage
 \section{Element Społecznościowy}
 
@@ -546,6 +490,9 @@ W przypdaku wygaśnięcia Tokenu JWT, serwis Spring Boot zwróci 401 forbidden, 
 \subsection{Strona główna użytkownika}
 
 
+
+
+
 \begin{figure}[H]
 	\centering
 	\includegraphics[
@@ -553,185 +500,707 @@ W przypdaku wygaśnięcia Tokenu JWT, serwis Spring Boot zwróci 401 forbidden, 
 	height=0.28\textheight,
 	keepaspectratio
 	]{"./inżynierka_zdjecia/user_panel_main"}
-	\caption{Na obrazie widoczny sposób przechowywania tokenów wygenerowanych dla konta}
+	\caption{Strona głowna aplikacji - Wersja Destopowa}
 	\label{fig:userPanelMain}
 \end{figure}
 
-
-\newpage
-\section{Funkcje Quality of Life (QoL}
-\subsubsection*{Filtrowanie daych}
-
-- Z zcasem jak zawarotść wspólnie tworzona przez społecznośc rośnie i rośnie, coraz trudniej przecietnemu uzytkownikowi
-
-4. Evaluating Advanced Search Interfaces Using Established Information-Seeking Models (2009)
-Autorzy: Max L. Wilson, m.c. schraefel, Ryen W. White
-
-Artykuł naukowy – DOI tu podkreśla jak wazne i usprawniajace korxystanie z apliakcji jest zastosowanie filtrów
-
-Aplikakcja implementuje standardowy filtr
-
-\newpage
-\chapter{Testy Aplikacji}
-\section{Testy jednostkowe}
-
-\newpage
-\section{Testy użyteczności przez użytkowników}
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/user_panel_phone"}
+	\caption{Strona głowna aplikacji - Wersja na telefon}
+	\label{fig:userPanePhone}
+\end{figure}
 
 
-\chapter{Przegląd literatury}
+Na głównym widoku jaki zobaczy użytkownik po zalogowaniu się powinny w pierwszej kolejności być widoczne najważniejsze informacje oraz niedawne powiadomienia, w przedstawianej pracy inżynierskiej użytkownik ma podgląd na ważniejsze informacje i powiadomienia od administracji zarządzającej apliakcją oraz informującą o wazniejszych wydarzeniach klubowych lub o przyszłych czynnościach związanych z zarządzaniem serwisem internetowymm, użytkownik może kliknąć w wyświetlane powiadomienia aby wyświetlić okno ze szczegółami.
 
 
-\newpage
-\chapter{Metodyka i narzędzia badawcze}
-
-\section{Opis i źródło danych}
-Opis Aplikacji:
- Aplikacja będzie forum internetowym dla rowerzystów zawierającym moderację, oraz interfejs dla użytkownika. Główną cechą aplikacji będzie integracja z google maps, dzięki czemu użytkownicy będą mieli możliwość tworzyć i postowąc trasy swoich ścieżek. Użytkownicy będą mogli oceniać różne szlaki i organizować na nich meetup'y. Do forum będzie dołączona aplikacja pozwalająca rowerzystom na udostępnianie lokalizacji przez google maps w celu zapisanie swojej trasy i zapostowania jej na forum. Trasy rowerowe będą ocenianie przez użytkowników, widoczny będzie ranking najlepszych tras oraz możliwość organizowania spotkań dla rowerzystów na wybranym szlaku.
-
-		\vspace{0.5cm}
-Zbiór danych - Oparty na MySql - Obsłubiwany w Spring Boot
-\begin{itemize}
-\item- Użytkownik - dane konta, informacje o wpisach, trasy stworzone przez użytkownika
-\item- Trasa - Długość, lokalizacja, data publikacji
-\item- Wpis na forum - Treść, nazwa użytkownika, data publikacji
-\item- Komentarz - Treść, nazwa użytkownika, data publikacji
-\end{itemize}
-
-
-
-\section{Wybór technologii i architektura}
-
-\begin{itemize}
-\item FrontEnd aplikacji:
-- React - Jest to złożona biblioteka JavaScript idealnie nadająca się do nowoczesnych aplikacji webowych pozwalająca na zaprojektowanie Single-Page Application.
-\item	Backend:
-Spring Boot - Technologia w języku Java, do stworzenia szybko działającego systemu CRUD 
-\item Baza Danych - DO przechowywania danyh mykorzystam baze MySQL, to nowczesny i sprawnie działający framework
-\item Technologie Open-Source: OpenStreetMap API, OpenRouteService API, GraphHopper API
-\end{itemize}
 
 \begin{figure}[H]
 	\centering
-	\caption{}
-	\includegraphics[width=0.7\linewidth]{Wykres_praca_dyplomowa}
-	\label{fig:wykres}
-	
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/user_panel_phone_invites"}
+	\caption{Strona głowna aplikacji - Wersja na telefon - Zaproszenia na spotkania dla rowerzystów}
+	\label{fig:userPanelPhoneInvitations}
 \end{figure}
 
-\section{Planowane złożone funkcje aplikacji}
-\begin{enumerate}
-\item Wykorzystanie bibliotek open-source typu OpenStreetMap API, GraphHopper API i OpenRouteService API   oraz połaczenie tego z 
+Użytkownik ma widok na listę zaproszeń - Zaproszenia są rozdzielane na podstawie informacji pobranyhc z bazy danych informujących a statusie zaproszenia, dzięki temu fronedn ma możliwość rodzielenia pobranych zaproszeń na zaakceptowane, odrzucone oraz nieaktualne.
 
-\item Moduł mapowy aplikacji będzie wykorzystywał dane kartograficzne udostępniane przez OpenStreetMap.  Dopuszcza się alternatywnie wykorzystanie  Mapbox  lub Google Maps API. W celu realizacji funkcji wyznaczania tras, obliczania długości przejazdu oraz analizy przebiegu tras planowane jest wykorzystanie usług OpenRouteService API lub GraphHopper API. 
-
-\item Implementacja złożonego algorytmu oferujacego rekomendacje szlaków rowerowych dla użytkownika na podstawie wczesniej odbytych szlaków
-\end{enumerate}
-
-
-\section{Planowane metryki oceny działania aplikacji}
-
-\begin{enumerate}
-\item Ocena podstawowej funkcjonalności aplikacji - Test współgrania biblioteki API z danymi mapy z technologią FronEnd aplikacji
-\item  Testy działania systemu rejestrowania i logowania użytkowników oraz testy poprawnego działąnia panelu administratora
-\item  Ocena działania algorytmu rekoemndacji: Porównianierekomendowanych tras z historią dotychczasowych szlaków wybranych przez uzytkownika
-\item  Testy poprawnego działania kalendarza spotkań klubowych - Test na testowych datach aby sprawdzić czy aplikacja działająca na serwerze poprawnie monitoruje aktualną datę
-\end{enumerate}
-
-Przykładową metryką wydajności będzie średni czas odpowiedzi systemu:
-
-\begin{equation}
-	T_{avg} = \frac{\sum_{i=1}^{n} T_i}{n}
-\end{equation}
-
-gdzie:
-
-\begin{itemize}
-	\item $T_i$ -- czas realizacji pojedynczego żądania,
-	\item $n$ -- liczba wykonanych pomiarów.
-\end{itemize}
-
-Dla systemu rekomendacji tras zastosowana zostanie metryka Precision:
-
-\begin{equation}
-	Precision = \frac{TP}{TP + FP}
-\end{equation}
-
-gdzie:
-
-\begin{itemize}
-	\item $TP$ -- liczba poprawnie zarekomendowanych tras,
-	\item $FP$ -- liczba błędnie zarekomendowanych tras.
-\end{itemize}
-
-\chapter{Ekperyment i wyniki}
-
-\begin{figure}[H]
-	\centering
-	\caption{}
-	\includegraphics[width=0.7\linewidth]{PBS_WTIiE}
-	\label{fig:pbswtiie}
-
-\end{figure}
-\FloatBarrier
-	
-\section{Dowód zatwierdzenia tematu w APD}
-
-	\begin{figure}[H]
-		\centering
-		\includegraphics[width=0.7\linewidth]{"../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński"}
-		\caption{}
-		\label{fig:tematapdarkadiuszcieszynski}
-	\end{figure}
-
-\section{Architektura Klas w Projekcie}
-	\begin{figure}[H]
-		\centering
-		\includegraphics[width=0.7\linewidth]{klasy_praca_dyplomowa.drawio}
-		\caption{}
-		\label{fig:klasypracadyplomowa}
-	\end{figure}
-	
-
-\section{Przykładowa encja z bazy danych w kodzie Spring Boot}
-```latex
-\begin{lstlisting}[caption={Klasa encji User}, label={lst:user-entity}]
-	package org.example.backend_praca_dyplomowa.Entity;
-	
-	import jakarta.persistence.Entity;
-	import jakarta.persistence.GeneratedValue;
-	import jakarta.persistence.GenerationType;
-	import jakarta.persistence.Id;
-	import lombok.Getter;
-	import lombok.Setter;
-	
+\begin{lstlisting}[
+	language=Java,
+	caption={Dto z danymi spotkań - na podstawie informacji o statusie zaproszenia i spotkania frontend odpowiednio rozdziela pobrane spotkania},
+	label={lst:user}
+	]
 	@Setter
 	@Getter
-	@Entity
-	public class User {
+	@NoArgsConstructor
+	@AllArgsConstructor
+	public class InvitationDTO {
 		
-		@Id
-		@GeneratedValue(strategy = GenerationType.IDENTITY)
 		private Long id;
+		private String name;
+		private LocalDateTime dateTime;
+		private User_Invitation_Status status;
+		private String track_name;
+		private Boolean isFinished;
+		private Long meetingID;
 		
-		private String username;
-		private String password;
-		private String role;
-		
-		// Getters and setters
 	}
+	
+}
 \end{lstlisting}
-```
+
+Użytkownik musi mieć możliwość zobaczyć szczegóły każdego spotkania, gdzie ma podgląd na liste zaproszonych uczestników i ich status, może wejść na podgląd szlaku aby sprawdzić czy odpowiada mu wspólne spotkanie na danej trasie turystycznej.
+
+Użytkownicy mają możliwość w każdej chwili zrezygnować ze spotkania oraz anulować wlasne spotkanie, aktualne spotkania są oddzielone od spotkań, które zostały anulowane lub zakończyly się
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/encje_meeting_inżynierka"}
+	\caption{Relacje pomiędzy poszczególnymi encjami w bazie danych - Logika spotkań i Uczestnikow}
+	\label{fig:schemat_encji}
+\end{figure}
 
 
-Wzór na RMSE:
+Warstwa Backend aplikacji regularnie przegląda utworzone spotkania i aktualizuje je na podstawie ustawionej daty spotkania, domyślnie każde spotkanie zostaje zaktualizowane jako "zakończone" po 24 godzinach przez funkcję typu @Scheduled, użytkownik może przeglądać nieaktulane spotkania w osobnym panelu  
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/user_panel_phone_invites_popup1"}
+	\caption{Strona głowna aplikacji - Wersja na telefon - Zaproszenia na spotkania dla rowerzystów}
+	\label{fig:userPanelPhoneInvitationsPopup}
+\end{figure}
+
+
+
+\subsection{Tworzenie autorskich szlaków}
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/formularz_szlak_desktop"}
+		\caption{Formularz tworzenia trasy - Desktop}
+		\label{fig:trackCreateDesktop}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/formularz_szlak_telefon"}
+		\caption{Formularz tworzenia trasy - Telefon}
+		\label{fig:trackCreatePhone}
+	\end{minipage}
+\end{figure}
+
+Jednym z najważniejszych zalożeń pracy inżynierskiej jest przystępna możliwość tworzenia własnych szlaków i publikowania ich dla globalnej spolęcznosci, użytkownik może łatwo wejść w intuicyjny formularz do tworzenia takowych tras turystycznych, w formularzu użytkownik ma możliwość:
+
+\begin{itemize}
+	\item Nadania nazwy szlaku,
+	\item Określenia typu szlaku,
+	\item Opisać szlak, podać ważniejsze informacje o szlaku
+	\item Dodać zdjęcia ze szlaku
+
+
+	
+\end{itemize}
+
+
+Formularz zawiera typowe okna do wprowadzenia danych oraz wyświetla mapę OpenStreetMap, projekt opensource oferujący dane na temat mapy Ziemii, mapa ma możliwość powiększania i pomniejszania widoku,
+
+W tej części aplikacji nastepuje komunikacja apliakcji z serwisem OpenRouteService, który odpowiada za wyznaczanie szlaku i przekazania danych o nim, łącznie z długością szlaku i przewidywanym czasem potrzebnym do jego ukończenia.
+
+Na potrzeby pracy inżynierskiej wykorzystuje darmową publiczną wersję od OpenRouteService, wersja ta posiada limit 2000 zapytań API na dobę, co jest wystarczajacą liczba na potrzeby malego serwisu, w ramach potrzeby dla dużej rosnącej spoleczności firma zarządzająca ORM przewiduje możliwość zalożenia własnego serwera obslugującego serwis. Aby uniknąc przekroczenia limitu dla publicznego serwisu OpenRouteService, można także wprowadzic limity dzienne zapytań dla każdego użytkownika.
+
+Komunikacja jest przeprowadzania przez Spring Boot, dzieki czemu uzytkownik nie ma możliwości podejrzenia klucza API do serwisu ORM oraz cała aplikacja ma większą kontrolę nad przesyłem danych co ułatwia dalszy rozwoj np:. wprowadzenie limitów na zapytania. Wykorzystanie warstwy backend aplikaji pozwala także na ograniczenie operacji tworzenia dannych szlaku wyłącznie dla zalogowanych użytkowników.
+
+
+\begin{lstlisting}[
+	language=Java,
+	caption={Serwis w warstwie backend- Wysyłający zapytanie o dane do szlaku do ORM},
+	label={lst:user}
+	]
+	
+	@Service
+	public class OpenRouteService {
+			
+			//url do pobrania danych o trasach dla rowerow
+			String url =
+			"https://api.heigit.org/openrouteservice/v2/directions/cycling-regular/geojson";
+			
+			HttpHeaders headers = new HttpHeaders();
+			headers.setContentType(MediaType.APPLICATION_JSON);
+			headers.set("Authorization", orsApiKey);
+			
+			Map<String, Object> body = Map.of(
+			"coordinates", coordinates
+			);
+			
+			HttpEntity<Map<String, Object>> request =
+			new HttpEntity<>(body, headers);
+			
+			try {
+				ResponseEntity<JsonNode> response = restTemplate.exchange(
+				url,
+				HttpMethod.POST,
+				request,
+				JsonNode.class
+				);
+				
+				
+				return response.getBody();
+				
+		}
+}
+\end{lstlisting}
+
+
+W celu ograniczenia wysyłanych zapytań do ORM, przy tworzeniu szlaku użytkownik umieszcza na mapie punkty reprezentujące poszczegolne wszpolrzędne kolejnych etapów szlaku, aplikacja wymaga od użytkownika w pierwszej kolejności zaznaczenia początkowego i końcowego punktu szlaku, następnie uzytkownik ma możliwosć dodawania dowolnej liczny punktów "pośrednich", po wyznaczeniu porządanej przez siebie trasy użytkownik wysyła zapytanie http przechowujące wspólrzędne zaznaczonych punktów, które następnie są wysylane do serwisu ORM gdzie obliczana jest odpowiednia trasa
+
+
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_1"}
+		\caption{Obliczanie trasy - Przed wysłaniem zapytania do ORM}
+		\label{fig:trackCalcualteBegore}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_2"}
+		\caption{Obliczanie trasy - Po wysłaniu zapytania do ORM}
+		\label{fig:trackCalcualteAfter}
+	\end{minipage}
+\end{figure}
+
+
+Może dojść do sytuacji w której, ORM obliczy trasę, jakiej nie oczekiwał uzytkownik, dlatego utworzone punkty mogą być ręcznie przesuwane, usuwane, jest też możliwość wprowadzania nowych punktów między już istniejące, aby ułatwic edycję pomniejszych etapów dla dłuższych tras, prezentowane tu rozwiązanie tworzenia szlaków jest mocno zbliżone do rozwiązania wykorzystywanego w rynkowej aplikacji Kommot.
+
+Przebieg szlaku rowerowego przechowywany jest z wykorzystaniem standardu GeoJSON, używanego do doywanego do reprezentowania danych geograficznych w formacie JSON. W przypadku aplikacji zastosowano typ geometrii LineString,który reprezentuje trase jako zbiór uporządkowanych punktów geograficznych połączonych odcinkami.
+
+Każdy punkt reprezentowany jest przez parę wartości, które określają długość oraz szerokość geograficzną. Kolejność punktów w tablicy odpowiada przebiegowi trasy od punktu początkowego do punktu końcowego.
+
+Geometria szlaku generowana jest na podstawie odpowiedzi otrzymanej z usługi OpenRouteService. Następnie wykorzystywana jest do wizualizacji przebiegu trasy na mapie za pomocą biblioteki Leaflet.
+
+Przed przesłaniem danych do warstwy backendowej geometria trasy poddawana jest serializacji do postaci ciągu znaków w formacie JSON za pomocą funkcji JSON.stringify().
+
+W encji Track dane dotyczące przebiegu szlaku przechowywane są w polu coordinatesRoute typu String, mapowanym na kolumnę typu TEXT w relacyjnej bazie danych. Takie rozwiązanie umożliwia przechowywanie zmiennej liczby punktów geograficznych, ktore są potem wykorzystywane do opisu przebiegu szlaków.
+
+Po utworzeniu szlaku użytkownik jest przekierowany do jego publicznego podglądu aby zobaczyć uzyskany efekt, nastepnie może przejść do dalszego korzystania z aplikacji. 
+Zdjęcia przypisane do utworzonego szlaku zapisywane są w specjalnym folderze w apliakcji SPring boot, zdjęcia są wyświetlane użytkownikom poprzez adres http ze ścieżką do folderu z danym obrazem.
+
+
+
+\newpage
+\subsection{Przeglądanie bazy szlakow aplikacji}
+
+
+
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_list_desktop"}
+		\caption{Obliczanie trasy - Przed wysłaniem zapytania do ORM}
+		\label{fig:trackListDesktop}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_list_telefon"}
+		\caption{Obliczanie trasy - Po wysłaniu zapytania do ORM}
+		\label{fig:trackListTelefon}
+	\end{minipage}
+\end{figure}
+
+
+Użytkownicy chca czytelną liste do przeglądania zawartości oferowanej przez szlak. W sytuacji,  w której użytkownik ma określone wymagania co do szlaku powinien mieć możliwośc przefiltrowania istniejącej zawartości aby móc łatwo znaleść poszukiwaną trasę.
+Lista jest prezentowana w segmentach po 10 szlaków, domyślnie filtrowanych od najnowszych do najstarszych, użytkownik ma widok na średnią ocen danego szlaku, jej nazwę, typ oraz krótki opis. Poprzez wciskanie kolejnych indeksów uzytkownik pobiera kolejne 10 szlaków z pobranej listy
+ Aplikacja oferuje możliwość filtrowania na podstawie nazwy, średniej oceny, lub popularności. Przewiduje sie, że wiele osób korzystających z aplikacji będzie z niej korzystało w terenie i może miec zamiar znaleść dla siebie szlak, ktorego punkt startowy znajduje sie blisko aktualnego położenia użytkownika, dlatego aplikacja oferuje opcjonalną możliwość wyszukania tras w wybranym promieniu od użytkownika, jeżeli nie zostało to zrobione wcześniej, przeglądarka, na której jest uruchomiona aplikacja, poprosi użytkownika o udostępnienie aktualnej lokalizacji, następnie poprzez wbudowaną geolokalizację w przeglądarce pobierane są wspólrzędne użytkownika, które nastepnie są wysyłane do serwisu Spring Boot. W warstie backend zostają pobrane wspólrzędne punktu startowego dla każdego szlaku i zostaje wykonane porównanie ze wspołrzędnymi przesłanymi przez warstwę frontend. Poprzez wykorzystanie równania Haversine formula obliczona jest odległość i zostają zwrócone szlaki znajdujące się w wyznaczonym promieniu od użytkownika.
+\newpage
+
+Wzór Haversine Formula:
+
 \begin{equation}
-	\sqrt{\sum\limits_{i=1}^N} \frac{(\hat{y_i}-y_i)^2}{n}
+	a = \sin^2\left(\frac{\Delta\varphi}{2}\right)
+	+ \cos(\varphi_1)\cos(\varphi_2)
+	\sin^2\left(\frac{\Delta\lambda}{2}\right)
 \end{equation}
 
-\chapter{Podsumowanie}
-Planowane Kamienie milowe w projekcie:
-\begin{enumerate} \item \textbf{Sierpień--wrzesień} -- zaprojektowanie logiki kont użytkowników oraz stworzenie systemu umożliwiającego tworzenie i planowanie spotkań klubowych. \item \textbf{Październik--grudzień} -- zaprojektowanie mechanizmu tworzenia tras rowerowych przez użytkowników oraz przygotowanie spójnego i czytelnego interfejsu użytkownika. \item \textbf{Styczeń} -- implementacja dodatkowych funkcjonalności oraz dopracowanie istniejących elementów aplikacji pod względem funkcjonalnym i wizualnym. \end{enumerate} Przyjęty podział na etapy pozwala na stopniową realizację kolejnych funkcjonalności systemu, rozpoczynając od podstawowych mechanizmów związanych z obsługą użytkowników i organizacją spotkań, a następnie rozwijając aplikację o funkcje związane z planowaniem tras rowerowych i dodatkowymi możliwościami systemu.
+\begin{equation}
+	c = 2\operatorname{atan2}(\sqrt{a},\sqrt{1-a})
+\end{equation}
+
+\begin{equation}
+	d = R \cdot c
+\end{equation}
+
+\noindent gdzie:
+\begin{itemize}
+	\item $d$ -- odległość pomiędzy dwoma punktami
+	na powierzchni Ziemi [km],
+	\item $R$ -- średni promień Ziemi (6371 km),
+	\item $\varphi_1$ -- szerokość geograficzna
+	lokalizacji użytkownika,
+	\item $\varphi_2$ -- szerokość geograficzna
+	punktu początkowego szlaku,
+	\item $\lambda_1$ -- długość geograficzna
+	lokalizacji użytkownika,
+	\item $\lambda_2$ -- długość geograficzna
+	punktu początkowego szlaku,
+	\item $\Delta\varphi$ -- różnica szerokości
+	geograficznych ($\varphi_2-\varphi_1$),
+	\item $\Delta\lambda$ -- różnica długości
+	geograficznych ($\lambda_2-\lambda_1$),
+	\item $a$ -- pomocnicza wartość obliczana
+	na podstawie współrzędnych geograficznych,
+	\item $c$ -- odległość kątowa pomiędzy punktami
+	wyrażona w radianach.
+\end{itemize}
+
+
+
+W pobieraniu listy stosowana jest paginacja, w celu ograniczenia obciążenia na serwisie Spring Boot, za każdym razem pobieranie jest 10 szlaków do podglądu, użytkownik może swobodnie przechodizć przez kolejne elementy korzystajac z indeksów na górze i na dole listy. Zastosowanie paginacji pozwala na czyteleniejszą listę dla użytkownika i zmiejszenie obciążenia wartwy backend przy jednoczesnym zwiększeniu wydajności. 
+
+
+
+\newpage
+\subsection{Podgląd szlaku, wystawianie opinii trasie i tworzenie nowego spotkania}
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_view_desktop"}
+		\caption{Obliczanie trasy - Przed wysłaniem zapytania do ORM}
+		\label{fig:trackViewDesktop}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/track_view_telefon"}
+		\caption{Obliczanie trasy - Po wysłaniu zapytania do ORM}
+		\label{fig:trackViewPhone}
+	\end{minipage}
+\end{figure}
+
+Z widoku listy Użytkownik może przejść do szczegółowego widoku danej trasy, aby zobaczyć czy wybrany szlak spełnia jego wymagania. Na tym widoku użytkownik ma opcję stworzenia własnego spotkania, rozpoczęcia jazdy szlakiem, lub wystawienia oceny trasie turystycznej z opjconalnym komentarzem do oceny, ocena może byc zmieniona w każdej chwili, pod podglądem szlaku wyświetlana jest lista komentarzy użytkownikow 
+
+\subsubsection{Wystawianie oceny}
+Szlak jest oceniany w skali 1-5. Wartość ta jest repreztowana graficznie przez symbole gwiazd, do oceny uzytkownik może dodać też swój komentarz, w bazie zapisany jako String comment z dopuszczoną wartością null. Nie wymaga się od użytkownikow ukończenia szlaku, w sytuacji gdyby stworzony szlak prowadził przez niebezpieczne tereny (np:. bagno) lub przez obiekty niedostepne do użytku, rowerzyści powinni mieć możliwość ocenienia takiej trasy turystycznej.
+
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/1star"}
+		\caption{Użytkownik ocenia szlak na ocene 1}
+		\label{fig:1star}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/2stars"}
+		\caption{Użytkownik ocenia szlak na ocene 4}
+		\label{fig:4stars}
+	\end{minipage}
+		\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/opinion"}
+		\caption{Użytkownik ocenia szlak na ocene 4}
+		\label{fig:opinion}
+	\end{minipage}
+\end{figure}
+
+
+\subsubsection{Tworzenie nowego spotkania na szlaku}
+
+Z poziomu widoku szlaku użytkownik może zorganizować wspólne spotkanie, na które może zaprosic innych użytkownikow serwisu, w formularzu znajduje się prosta wyszukiwarka, pozwalająca znaleść konta o określonym loginie. Po utworzeniu spotkania wszystkim zaproszonym w panelu głównym aplikacji zostanie wyświetlone zaproszenie do zaakceptowania na to spotkanie
+\begin{figure}[H]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/create_meeting_1"}
+		\caption{Informacje o spotkaniu}
+		\label{fig:meeting1}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.28\textheight,
+		keepaspectratio
+		]{"./inżynierka_zdjecia/create_meeting_2"}
+		\caption{Wybieranie uczestnikow spotkania}
+		\label{fig:meeting2}
+	\end{minipage}
+
+\end{figure}
+
+Przy wysylaniu szlaku dane są odpowwednio przygotowywane, usuwane są zbędne znaki z tekstu, i dane są przekazywane do warstwy backend
+
+W celu zapewnienia responsywności interfejsu filtrowanie listy
+użytkowników dostępnych do zaproszenia na spotkanie wykonywane
+jest przez frontend automatycznie przy wpisywaniu. Wyszukiwanie odbywa się
+na podstawie nazwy użytkownika oraz adresu e-mail, bez konieczności
+wysyłania dodatkowych zapytań do serwera przy każdej zmianie w zapytaniu.
+
+\begin{lstlisting}[
+	language=JavaScript,
+	caption={Wyrażenia regularne formularza rejestracyjnego},
+	label={lst:validation}
+	]
+	 const requestData = {
+		name: meeting.title.trim(),
+		dateTime: `${meeting.date}T${meeting.time}`,
+		description: meeting.description.trim(),
+		participantIds: invitedUsers.map(user => user.id),
+		trackID: track.id
+	};
+	
+	 const response = await apiRequest(
+	"/api/meetings/createMeeting",
+	{
+		method: "POST",
+		body: JSON.stringify(requestData),
+		responseType: "text"
+	}
+	);
+	
+	
+	const filteredUsers = users.filter(user =>
+	`${user.name} ${user.email}`
+	.toLowerCase()
+	.includes(userSearch.toLowerCase())
+	);
+	
+	
+\end{lstlisting}
+
+
+
+
+\subsection{Nawigacja po szlaku rowerowym}
+
+Z widoku podgladu szlaku rowerowego użytkownik może zacząć jazdę danym szlakiem, przed rozpoczęciem jazdy będzie wymagane od niego udostępnienie lokalizacji przeglądarce, geolokalizacja jest pobierana przez wbudowana domyśłną funckję języka JavaScript
+
+
+	
+	\begin{lstlisting}[
+		language=JavaScript,
+		caption={Fragment pobierający wpołrzędne z urządzenia, na którym jest uruchomiona przeglądarka},
+		label={lst:geolocation}]
+		
+	const watchId = navigator.geolocation.watchPosition(
+		(position) => {
+			const {
+				latitude,
+				longitude,
+				accuracy: gpsAccuracy,
+			} = position.coords;
+			
+		
+	\end{lstlisting}
+	
+	
+	watchPosiotion() jest istotnym elementem w podanym fragmencie, gdyż umożliwia stałe aktualizowanie lokalizacji użytkownika co jest bardzo ważne, jeżeli rowerzysta ma miec podgląd na swoją pozycję względem szlaku podczas jazdy.
+	
+	
+	\begin{figure}[H]
+		\centering
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\includegraphics[
+			width=\linewidth,
+			height=0.28\textheight,
+			keepaspectratio
+			]{"./inżynierka_zdjecia/track_ride_1"}
+			\caption{Jazda wybranym szlakiem - Początek}
+			\label{fig:track1}
+		\end{minipage}
+		\hfill
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\includegraphics[
+			width=\linewidth,
+			height=0.28\textheight,
+			keepaspectratio
+			]{"./inżynierka_zdjecia/track_ride_2"}
+			\caption{Jazda wybranym szlakiem - Końcowy etap}
+			\label{fig:track2}
+		\end{minipage}
+		
+	\end{figure}
+	
+	
+	Po rozpoczęciu udostępniania lokalizacji rowerzysta będzie musiał podjechac w strefę startu aby przejść do etapu jazdy szlakiem ("Jazda rozpoczęta"), stan ten utrzymuje się dopóki rowerzysta nie dotrze do punktu końcowego szlaku. Po dotarciu do strefy "mety" sesja przechodzi w stan zakończenia trasy, pojawia się okno z informacją o zakończeniu szlaku i opcją wystawienia oceny szlakowi
+	Ten sposób działania sesji jazdy szlakiem oparty w całości na wartwie fronendowej aplikacji pozwala na stale działanie niezalężnie od stanu serweru apliakcji lub połączenia z internetem użytkownika chociaż po zakończeniu jazdy w tej sytuacji byłby porblem z wystawieniem oceny lub z powrotem do podglądu szlaku. 
+	
+
+\section{Element Administracji}
+Projekt jest w założeniu serwisem publicznym, na którym każda osoba może zalożyć konto. Administrator odpowiadający za serwis powinien mieć możliwość zarządzania istniejącymi użytkownikami oraz treścią udostępnioną na serwisie, aby móc rozwijac zdrową społeczność i zapobiegać napływowi toksycznej zawartości.
+
+
+W projekcie administartor ma swój własny wydzielony panel, na który automatycznie przechodzi po pomyślnym zalogowaniu, konto administratora ma przydzieloną role ROLE-ADMIN.
+
+
+\subsection{Zarządzanie kontami użytkownikow}
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_list_users"}
+	\caption{Schemat współpracy poszczególnych serwisów w działąniu apliakcji}
+	\label{fig:admin_users}
+\end{figure}
+
+Jest to ważniejsza część panelu administratora, w tym miejscu jest wyświetlana lista kont założonych w serwisie, podany jest login i e-mail przypisany do każdego konta, administrator może usunąc konto z bazy danych w razie potrzeby, zazwyczaj konta niepożądanych użytkowników są zawieszane, aby zachować ich dane, oraz żeby nie mieli możliwości ponownego założenia na ten sam e-mail. Zawieszone konto może zostać przywrócone jeżeli nastąpi taka potrzeba, konta użytkowników ustawione jako zawieszone będą automatycznie blokowane przez aplikację backendową.
+
+\newpage
+\begin{lstlisting}[
+	language=Java,
+	caption={Fragment logiki logowania sprawdzający stan konta użytkownika},
+	label={lst:user}
+	]
+	@Override
+	public AuthResponseDTO login(LoginDTO loginDto) {
+		
+		// sprawdzenie, czy użytkownik istnieje
+		User user = userRepository.findByUsernameOrEmail(
+		loginDto.getUsernameOrEmail(),
+		loginDto.getUsernameOrEmail()
+		).orElseThrow(() ->
+		new UsernameNotFoundException("Nie znaleziono użytkownika")
+		);
+		
+		// sprawdzenie zawieszenia konta
+		if (Boolean.TRUE.equals(user.getAccount_suspended())) {
+			throw new RuntimeException("Twoje konto zostało zawieszone.");
+		}
+	\end{lstlisting}
+ 
+ Zawieszanie konta z widoku administratora działa reaktywnie bez potrzeby odświeżania strony, po otrzymaniu wiadomości od Spring Boot o pomyślnym zawieszeniu konta dane na liście użytkownikóW zostają automatycznie zaktualizowane.
+ 
+ \begin{figure}[H]
+ 	\centering
+ 	\begin{minipage}{0.48\textwidth}
+ 		\centering
+ 		\includegraphics[
+ 		width=\linewidth,
+ 		height=0.28\textheight,
+ 		keepaspectratio
+ 		]{"./inżynierka_zdjecia/account_suspended"}
+ 		\caption{Administrator zawiesza wybrane konto}
+ 		\label{fig:meeting1}
+ 	\end{minipage}
+ 	\hfill
+ 	\begin{minipage}{0.48\textwidth}
+ 		\centering
+ 		\includegraphics[
+ 		width=\linewidth,
+ 		height=0.28\textheight,
+ 		keepaspectratio
+ 		]{"./inżynierka_zdjecia/login_suspended"}
+ 		\caption{Użytkownik nie ma możliwości zalogowania się na istniejące konto}
+ 		\label{fig:meeting2}
+ 	\end{minipage}
+ 	
+ \end{figure}
+ 
+ 
+\subsection{Zarządzanie komentarzami}
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_list_comments"}
+	\caption{Lista komentarzy opublikowanych w serwisie}
+	\label{fig:admin_comments}
+\end{figure}
+Jednym ze sposobów, w jaki użytkownicy mogą dodawać zawartość do wspólnie budowanej bazy danych serwisu jest wystawianie opinii pod utworzonymi trasami. Możliwość opublicznienia dowolnej treści tworzy ryzyko prób umyślnego "zapełnienia" całego serwisu problematycznymi komentarzami. Administrator pobiera wszystkie komentarze i weryfikuje ich treść, niepożądane komentarze mogą w każdej chwili zostać usunięte. W aplikacji komentarze nie są osobną encją, tylko są opcjonalną częścią opinii wystawianej szlakowi przez uzytkownika, więć z aplikacji backendowej pobierane są tak naprawde oceny, w których część "comment" nie posiada wartości null.
+
+
+
+
+\subsection{Zarządzanie bazą szlaków}
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_list_tracks_approve"}
+	\caption{Widok na panel zatwierdzania nowo dodanyhc szlaków}
+	\label{fig:admin_trakcs_approve}
+\end{figure}
+
+Podczas tworzenia szlaków użytkownicy mogą dodawać swoje zdjęcia ze szlaku, aby zwiększyć atrakcyjność prezentowanej przez siebie trasy, jednak tu ponownie powstaje niebezpieczeństwo opublikowania treści niezgodnej z tematyką serwisu, nienadającej się do oglądania w pracy lub nielegalnej, dlatego domyślnie każdy nowo utworzony szlak jest ustawiony jako isApproved = false, a w podglądzie szlaku wyświetlany jest komunikat, że zdjęcia przypisane do danego szlaku oczekują na zatwierdzenie przez administrację. Administrator ma widok na listę szlaków, które nie zostały jeszcze zatwierdzone oraz na przypisane im zdjęcia opublikowanie przez użytkowników, ma opcję usunięcia danego szlaku lub zatwierdzenia go, w wyniku czego przypisane zdjęcia będą widoczne dla użytkowników korzystających z serwisu.
+\begin{lstlisting}[
+	language=JavaScript,
+	caption={Fragment kodu w apliakcji frontendowej sprawdzający czy zdjęcia są zatwierdzone do wyswietlania},
+	label={lst:validation}	]
+	
+	{track.contentApprovedByAdmin === true ? (
+		track.images && track.images.length > 0 ? (
+		<div className={styles.imageGallery}>
+		{track.images.map((image) => (
+			<img
+			key={image.id}
+			src={`${API_URL}${image.url}`}
+			alt={`Zdjęcie szlaku ${track.name}`}
+			className={styles.trackImage}
+			/>
+			))}
+		</div>
+		) : (
+		<p>Brak zdjęć dla tego szlaku.</p>
+		)
+		) : (
+		<p>Zdjęcia będą widoczne po zatwierdzeniu przez administratora.</p>
+		)}
+\end{lstlisting}
+
+
+Administrator powinien mieć stały dostęp do całej bazy szlaków w aplikaci, podobnie jak użytkownicy ma możliwość filtrowania listy tras rowerowych według preferencji, ponieważ są to dane publiczne, przy pobieraniu i filtrowaniu danych są wykorzystywane te same endpointy co w publicznej liście używanej przez zwykłych użytkowniów. Administartor ma możliwosć usunąc dowolny szlak z bazy danych, przy usunięciu szlaku zostają usunięte przypisane mu zdjęcia z dysku aplikacji.
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_list_tracks"}
+	\caption{Widok na listę szlaków przeznaczoną dla administratora}
+	\label{fig:admin_trakcs}
+\end{figure}
+Z widoku listy administrator może wejść w podgląd danego szlaku, jednak jako administrator nie ma możliwości tworzenia spotkań ani rozpoczynania jazdy przeglądaną trasą rowerową, zostaje wyświetlona informacja czy dana trasa była już zatwierdzana przez administrację.
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_list_tracks_view"}
+	\caption{Widok na listę szlaków przeznaczoną dla administratora}
+	\label{fig:admin_trakcs_view}
+\end{figure}
+
+\newpage
+\subsection{Tworzenie globalnych powiadomień}
+\begin{figure}[H]
+	\centering
+	\includegraphics[
+	width=0.85\linewidth,
+	height=0.28\textheight,
+	keepaspectratio
+	]{"./inżynierka_zdjecia/admin_announce"}
+	\caption{Formularz tworzenia nowego powiadomienia globalnego}
+	\label{fig:admin_announcements}
+\end{figure}
+
+Praca inżynierska jest projektowana z myślą o zbudowaniu społeczności rowerzystów, więc bardzo przydatna w pracy jest funkcjonalność tworzenia globalnych komunikatów pozwalających informować użytkownikóW o nadchodzących wydarzeniach społecznościowych, powiadomienia globalne mogą byc także wykorzystane do informowania o przyszlych aktualizacjach serwisu, przerwach w działaniu oraz do informowania o nowo zaimplementowanych funkcjonalnościach.
+Administrator ma dostep do formularza przedstawionego na rysunku 
+\ref{fig:admin_announcements} pozwalającego nadac tytuł oraz treść globalnemu powiadomieniu. Opublikowany komentarz jest stale zapisywany w bazie danych. Opublikowane powiadomienia są pobierane przez uzytkowników przy zalogowaniu, i są widoczne w sposób przedstawiony na obrazie 
+\ref{fig:userPanelMain}
+Wykorzystanie tego mechanizmu usprawnia komunikację pomiędzy administratorem a społecznością rowerzystów, a także ułatwia informowanie użytkowników o zmianach zachodzących w systemie
+
+
+\newpage
+\chapter{Testy Aplikacji }
+\section{Testy użyteczności}
+W celu oceny użyteczności pracy inżynierskiej przeprowadzono testy z udziałem potencjalnych użytkowników systemu. Użytkownicy mieli za zadanie wykonać szereg czynnosći związanych z wykorzystanim aplikacji
+
+
+
+\newpage
+\section{Testy jednostkowe}
+
+
+
+
+\chapter{Wnioski}
+Celem pracy inżynierskiej było zaprojektowanie serwisu internetowego wspierającego rozwój społeczności miłośnikow dwóch kółek. W ramach realizacji projektu opracowano system umożliwiający użytkownikom między innymi tworzenie i udostępnianie tras rowerowych, ocenianie ich, 
+oraz organizowanie spólnych spotkań na wybranych szlakach
+Realizacja projektu pozwoliła na praktyczne wykorzystanie technologii wykorzystywanych w tworzeniu współczesnych aplikacji internetowych. Zastosowanie architektury klient–serwer oraz rozdzielenie warstwy frontendowej i backendowej pozwolilo na rozwijanie różnych elementów systemu niezależnie od siebie.
+
+Wykorzystanie frameworków Spring Boot i React pozwoliło na opracowanie interfejsu użytkownika oraz warstwy odpowiedzialnej za obsługę logiki wyznaczania tras rowerowych oraz operacji na bazie danych. Z kolei implementacja bazy danych PostgreSQL umożliwiło przechowywanie i zarządzanie danymi użytkowników, tras oraz spotkań rowerowych.
+
+Jednym z bardziej wymagających elementów projektu było wykorzystanie usług geolokalizacyjnych oraz zaimplementowanie interaktywnej mapy. Dzięki nim użytkownicy mogą tworzyć trasy rowerowe, przeglądać podgląd wybranego slaku na mapie oraz wybrać się na przejażdżkę wybraną trasą. 
+
+Ważnym aspektem aplikacji jest również jej charakter społecznościowy. Możliwość organizowania spotkań, udostępniania tras oraz ich oceniania sprzyja wymianie doświadczeń pomiędzy użytkownikami i może wesprzeć globalną turystykę rowerową.
+Realizacja projektu pozwoliła na pogłębienie wiedzy z zakresu projektowania i implementacji aplikacji internetowych, komunikacji pomiędzy klientem a serwerem, projektowania baz danych oraz integracji z zewnętrznymi usługami.
+
+Opracowany system stanowi podstawę do dalszego rozwoju. W przyszłości aplikacja mogłaby zostać rozbudowana o dodatkowe funkcjonalności, takie jak personalizowane rekomendacje tras, system osiągnięć użytkowników, integracja z urządzeniami sportowymi czy rozbudowane statystyki przejazdów.
+Przygotowany projekt może dalej być rozbudowywane o nowe funkcjonalności, takie jak algortm rekomendacji tras na podstawie preferencji użytkownika, grupowe śledzenie pozycji na mapie uczestników spotkania, lub export plików .ics z danymi spotkania do wykorzystania w zewnętrzych aplikacjach np.: Google Calendar.  
+.
 % --- bibliografia ---
 \newpage
 \printbibliography[title={Bibliografia}]

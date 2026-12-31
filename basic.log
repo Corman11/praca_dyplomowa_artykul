@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2026.4.15)  30 DEC 2026 03:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2026.4.15)  31 DEC 2026 02:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -508,6 +508,27 @@ Package babel Info: 'polish' activates 'polish' shorthands.
 
 LaTeX Warning: Label `lst:user' multiply defined.
 
+
+LaTeX Warning: Label `lst:user' multiply defined.
+
+
+LaTeX Warning: Label `lst:user' multiply defined.
+
+
+LaTeX Warning: Label `lst:validation' multiply defined.
+
+
+LaTeX Warning: Label `lst:user' multiply defined.
+
+
+LaTeX Warning: Label `fig:meeting1' multiply defined.
+
+
+LaTeX Warning: Label `fig:meeting2' multiply defined.
+
+
+LaTeX Warning: Label `lst:validation' multiply defined.
+
 )
 \openout1 = `basic.aux'.
 
@@ -667,56 +688,49 @@ Rozdzia\l  2.
 File: ./inżynierka_zdjecia/kommot_1.png Graphic file (type png)
 <use ./inżynierka_zdjecia/kommot_1.png>
 Package pdftex.def Info: ./inżynierka_zdjecia/kommot_1.png  used on input line
- 184.
+ 192.
 (pdftex.def)             Requested size: 409.71692pt x 172.47375pt.
-
-Overfull \hbox (0.70592pt too wide) in paragraph at lines 243--243
- []|\T1/cmr/bx/n/10.95 Projektowana 
- []
-
 
 
 [5 <./inżynierka_zdjecia/kommot_1.png>]
-
-[6]
 Rozdzia\l  3.
 
-Overfull \hbox (2.37439pt too wide) in paragraph at lines 277--278
+Overfull \hbox (2.37439pt too wide) in paragraph at lines 224--225
 []\T1/cmr/m/n/12 Zarz�dzanie kon-tami uzyt-kow-ni-k�w - Za-wie-sza-nie, Usu-wa-
 nie pro-ble-ma-tycz-nych u�yt-
  []
 
 
-Overfull \hbox (9.12901pt too wide) in paragraph at lines 291--292
+Overfull \hbox (9.12901pt too wide) in paragraph at lines 239--240
 []\T1/cmr/m/n/12 Mo�liwo�� utwo-rze-nia w�a-snego szlaku, z opcj� do-da-nia swo
 -ich zdj�� da-j�-cych wst�pny
  []
 
 
 
-[7
+[6
 
 ]
-<./inżynierka_zdjecia/architektura_praca.jpg, id=55, 478.78876pt x 381.425pt>
+<./inżynierka_zdjecia/architektura_praca.jpg, id=49, 478.78876pt x 381.425pt>
 File: ./inżynierka_zdjecia/architektura_praca.jpg Graphic file (type jpg)
 <use ./inżynierka_zdjecia/architektura_praca.jpg>
 Package pdftex.def Info: ./inżynierka_zdjecia/architektura_praca.jpg  used on 
-input line 330.
+input line 278.
 (pdftex.def)             Requested size: 247.00635pt x 196.77654pt.
 
 
-[8 <./inżynierka_zdjecia/architektura_praca.jpg>]
-<./inżynierka_zdjecia/rejestrowanie1.png, id=59, 575.14874pt x 413.1435pt>
+[7 <./inżynierka_zdjecia/architektura_praca.jpg>]
+<./inżynierka_zdjecia/rejestrowanie1.png, id=53, 575.14874pt x 413.1435pt>
 File: ./inżynierka_zdjecia/rejestrowanie1.png Graphic file (type png)
 <use ./inżynierka_zdjecia/rejestrowanie1.png>
 Package pdftex.def Info: ./inżynierka_zdjecia/rejestrowanie1.png  used on inpu
-t line 352.
+t line 300.
 (pdftex.def)             Requested size: 218.51491pt x 156.96463pt.
-<./inżynierka_zdjecia/logowanie1.png, id=60, 472.76625pt x 352.31625pt>
+<./inżynierka_zdjecia/logowanie1.png, id=54, 472.76625pt x 352.31625pt>
 File: ./inżynierka_zdjecia/logowanie1.png Graphic file (type png)
 <use ./inżynierka_zdjecia/logowanie1.png>
 Package pdftex.def Info: ./inżynierka_zdjecia/logowanie1.png  used on input li
-ne 363.
+ne 311.
 (pdftex.def)             Requested size: 218.52112pt x 162.84694pt.
 
 (C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
@@ -735,7 +749,7 @@ See the Listings package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.404 	]
+l.352 	]
         
 The following languages weren't loadable:
     ,javascript$
@@ -748,34 +762,34 @@ See the Listings package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.404 	]
+l.352 	]
         
 The language is not loadable. Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
 
-Overfull \hbox (9.94632pt too wide) in paragraph at lines 408--410
+Overfull \hbox (9.94632pt too wide) in paragraph at lines 356--358
 [][][][][][][][][][][][][][][][][][][][][][] 
  []
 
 
 
-[9 <./inżynierka_zdjecia/rejestrowanie1.png> <./inżynierka_zdjecia/logowanie1
+[8 <./inżynierka_zdjecia/rejestrowanie1.png> <./inżynierka_zdjecia/logowanie1
 .png>]
 (C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2024/09/23 1.10c listings language file
 )
-Overfull \hbox (16.99466pt too wide) in paragraph at lines 444--445
+Overfull \hbox (16.99466pt too wide) in paragraph at lines 392--393
 [][][][][][][][][][][][][] 
  []
 
 
 
-[10]
+[9]
 ! Missing $ inserted.
 <inserted text> 
                 $
-l.492 ... jeśli nadawca ma przypisaną role ROLE_
+l.440 ... jeśli nadawca ma przypisaną role ROLE_
                                                   ADMIN
 I've inserted a begin-math/end-math symbol since I think
 you left one out. Proceed, with fingers crossed.
@@ -783,119 +797,739 @@ you left one out. Proceed, with fingers crossed.
 ! Missing $ inserted.
 <inserted text> 
                 $
-l.493 
+l.441 
       
 I've inserted a begin-math/end-math symbol since I think
 you left one out. Proceed, with fingers crossed.
 
 
-Overfull \hbox (59.2847pt too wide) in paragraph at lines 503--504
+Overfull \hbox (59.2847pt too wide) in paragraph at lines 451--452
 [][][][][][][][][][][][][][][][][][] 
  []
 
 
 
-[11]
-<./inżynierka_zdjecia/jwt_storage.png, id=75, 772.0845pt x 265.59225pt>
+[10]
+<./inżynierka_zdjecia/jwt_storage.png, id=69, 772.0845pt x 265.59225pt>
 File: ./inżynierka_zdjecia/jwt_storage.png Graphic file (type png)
 <use ./inżynierka_zdjecia/jwt_storage.png>
 Package pdftex.def Info: ./inżynierka_zdjecia/jwt_storage.png  used on input l
-ine 527.
+ine 475.
 (pdftex.def)             Requested size: 386.96022pt x 133.1119pt.
 
 
-[12 <./inżynierka_zdjecia/jwt_storage.png>]
-
-[13]
-<./inżynierka_zdjecia/user_panel_main.png, id=84, 1141.866pt x 513.117pt>
+[11 <./inżynierka_zdjecia/jwt_storage.png>]
+<./inżynierka_zdjecia/user_panel_main.png, id=74, 1141.866pt x 513.117pt>
 File: ./inżynierka_zdjecia/user_panel_main.png Graphic file (type png)
 <use ./inżynierka_zdjecia/user_panel_main.png>
 Package pdftex.def Info: ./inżynierka_zdjecia/user_panel_main.png  used on inp
-ut line 555.
+ut line 502.
 (pdftex.def)             Requested size: 386.95738pt x 173.88591pt.
+<./inżynierka_zdjecia/user_panel_phone.png, id=75, 272.217pt x 448.67625pt>
+File: ./inżynierka_zdjecia/user_panel_phone.png Graphic file (type png)
+<use ./inżynierka_zdjecia/user_panel_phone.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/user_panel_phone.png  used on in
+put line 513.
+(pdftex.def)             Requested size: 119.38539pt x 196.77461pt.
+<./inżynierka_zdjecia/user_panel_phone_invites.png, id=76, 274.02374pt x 446.8
+695pt>
+File: ./inżynierka_zdjecia/user_panel_phone_invites.png Graphic file (type png
+)
+<use ./inżynierka_zdjecia/user_panel_phone_invites.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/user_panel_phone_invites.png  us
+ed on input line 529.
+(pdftex.def)             Requested size: 120.66698pt x 196.78001pt.
 
 
-[14 <./inżynierka_zdjecia/user_panel_main.png>]
-
-[15]
-Rozdzia\l  4.
-
-
-[16
-
-]
-
-[17]
-Rozdzia\l  5.
+[12 <./inżynierka_zdjecia/user_panel_main.png> <./inżynierka_zdjecia/user_pan
+el_phone.png>]
+<./inżynierka_zdjecia/encje_meeting_inżynierka.jpg, id=83, 502.87875pt x 337.
+26pt>
+File: ./inżynierka_zdjecia/encje_meeting_inżynierka.jpg Graphic file (type jp
+g)
+<use ./inżynierka_zdjecia/encje_meeting_inżynierka.jpg>
+Package pdftex.def Info: ./inżynierka_zdjecia/encje_meeting_inżynierka.jpg  u
+sed on input line 570.
+(pdftex.def)             Requested size: 293.41171pt x 196.77911pt.
 
 
-[18
+[13 <./inżynierka_zdjecia/user_panel_phone_invites.png>]
+<./inżynierka_zdjecia/user_panel_phone_invites_popup1.png, id=88, 558.28575pt 
+x 441.44925pt>
+File: ./inżynierka_zdjecia/user_panel_phone_invites_popup1.png Graphic file (t
+ype png)
+<use ./inżynierka_zdjecia/user_panel_phone_invites_popup1.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/user_panel_phone_invites_popup1.
+png  used on input line 583.
+(pdftex.def)             Requested size: 248.85805pt x 196.77771pt.
+<./inżynierka_zdjecia/formularz_szlak_desktop.png, id=89, 747.39224pt x 458.91
+45pt>
+File: ./inżynierka_zdjecia/formularz_szlak_desktop.png Graphic file (type png)
 
-]
-Rozdzia\l  6.
-<Wykres_praca_dyplomowa.jpg, id=102, 522.95375pt x 420.57124pt>
-File: Wykres_praca_dyplomowa.jpg Graphic file (type jpg)
-<use Wykres_praca_dyplomowa.jpg>
-Package pdftex.def Info: Wykres_praca_dyplomowa.jpg  used on input line 617.
-(pdftex.def)             Requested size: 318.66948pt x 256.28497pt.
+<use ./inżynierka_zdjecia/formularz_szlak_desktop.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/formularz_szlak_desktop.png  use
+d on input line 599.
+(pdftex.def)             Requested size: 218.51726pt x 134.17418pt.
+<./inżynierka_zdjecia/formularz_szlak_telefon.png, id=90, 271.61475pt x 458.91
+45pt>
+File: ./inżynierka_zdjecia/formularz_szlak_telefon.png Graphic file (type png)
 
-
-[19
-
-]
-
-[20 <./Wykres_praca_dyplomowa.jpg>]
-
-[21]
-Rozdzia\l  7.
-
-
-pdfTeX warning: pdflatex.exe (file ./PBS_WTIiE.pdf): PDF inclusion: found PDF v
-ersion <1.6>, but at most version <1.5> allowed
-<PBS_WTIiE.pdf, id=115, 837.44069pt x 406.21161pt>
-File: PBS_WTIiE.pdf Graphic file (type pdf)
-<use PBS_WTIiE.pdf>
-Package pdftex.def Info: PBS_WTIiE.pdf  used on input line 672.
-(pdftex.def)             Requested size: 318.66948pt x 154.57275pt.
-<../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński.png, id=116, 540.21
-825pt x 501.072pt>
-File: ../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński.png Graphic fi
-le (type png)
-<use ../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński.png>
-Package pdftex.def Info: ../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszy�
-�ski.png  used on input line 682.
-(pdftex.def)             Requested size: 318.66948pt x 295.59169pt.
+<use ./inżynierka_zdjecia/formularz_szlak_telefon.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/formularz_szlak_telefon.png  use
+d on input line 610.
+(pdftex.def)             Requested size: 116.46465pt x 196.77618pt.
 
 
-[22
+[14 <./inżynierka_zdjecia/encje_meeting_inżynierka.jpg> <./inżynierka_zdjeci
+a/user_panel_phone_invites_popup1.png>]
 
- <./PBS_WTIiE.pdf>]
-<klasy_praca_dyplomowa.drawio.png, id=133, 553.06625pt x 771.88374pt>
-File: klasy_praca_dyplomowa.drawio.png Graphic file (type png)
-<use klasy_praca_dyplomowa.drawio.png>
-Package pdftex.def Info: klasy_praca_dyplomowa.drawio.png  used on input line 6
-90.
-(pdftex.def)             Requested size: 318.66948pt x 444.74838pt.
+[15 <./inżynierka_zdjecia/formularz_szlak_desktop.png> <./inżynierka_zdjecia/
+formularz_szlak_telefon.png>]
+Overfull \hbox (38.13968pt too wide) in paragraph at lines 647--648
+[][][][][][][][][][][][][][][][][][][] 
+ []
 
 
-[23 <../../Obrazy/Zrzuty ekranu/temat_APD_Arkadiusz_Cieszyński.png>]
+Overfull \hbox (277.78323pt too wide) in paragraph at lines 649--651
+[][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
 
-[24 <./klasy_praca_dyplomowa.drawio.png>]
-Overfull \hbox (16.99466pt too wide) in paragraph at lines 714--715
-[][][][][][][][][][][][][] 
+
+Overfull \hbox (73.38138pt too wide) in paragraph at lines 652--653
+[][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (2.89798pt too wide) in paragraph at lines 659--660
+[][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (179.10648pt too wide) in paragraph at lines 663--664
+[][][][][][][][][][][][][][][][] 
+ []
+
+<./inżynierka_zdjecia/track_1.png, id=100, 388.45125pt x 483.0045pt>
+File: ./inżynierka_zdjecia/track_1.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_1.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_1.png  used on input line 
+689.
+(pdftex.def)             Requested size: 158.25247pt x 196.77284pt.
+<./inżynierka_zdjecia/track_2.png, id=101, 386.6445pt x 477.58424pt>
+File: ./inżynierka_zdjecia/track_2.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_2.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_2.png  used on input line 
+700.
+(pdftex.def)             Requested size: 159.30992pt x 196.78001pt.
+
+
+[16]
+
+[17 <./inżynierka_zdjecia/track_1.png> <./inżynierka_zdjecia/track_2.png>]
+<./inżynierka_zdjecia/track_list_desktop.png, id=110, 747.9945pt x 510.10574pt
+>
+File: ./inżynierka_zdjecia/track_list_desktop.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_list_desktop.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_list_desktop.png  used on 
+input line 737.
+(pdftex.def)             Requested size: 218.51073pt x 149.01657pt.
+<./inżynierka_zdjecia/track_list_telefon.png, id=111, 269.20575pt x 458.9145pt
+>
+File: ./inżynierka_zdjecia/track_list_telefon.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_list_telefon.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_list_telefon.png  used on 
+input line 748.
+(pdftex.def)             Requested size: 115.43169pt x 196.77618pt.
+
+
+[18 <./inżynierka_zdjecia/track_list_desktop.png> <./inżynierka_zdjecia/track
+_list_telefon.png>]
+! Undefined control sequence.
+l.769 	c = 2\operatorname
+                         {atan2}(\sqrt{a},\sqrt{1-a})
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+
+[19]
+<./inżynierka_zdjecia/track_view_desktop.png, id=125, 741.972pt x 495.0495pt>
+File: ./inżynierka_zdjecia/track_view_desktop.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_view_desktop.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_view_desktop.png  used on 
+input line 815.
+(pdftex.def)             Requested size: 218.50623pt x 145.78905pt.
+<./inżynierka_zdjecia/track_view_telefon.png, id=126, 268.6035pt x 452.28975pt
+>
+File: ./inżynierka_zdjecia/track_view_telefon.png Graphic file (type png)
+<use ./inżynierka_zdjecia/track_view_telefon.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_view_telefon.png  used on 
+input line 826.
+(pdftex.def)             Requested size: 116.86206pt x 196.77896pt.
+<./inżynierka_zdjecia/1star.png, id=127, 190.91325pt x 249.93375pt>
+File: ./inżynierka_zdjecia/1star.png Graphic file (type png)
+<use ./inżynierka_zdjecia/1star.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/1star.png  used on input line 84
+5.
+(pdftex.def)             Requested size: 150.31584pt x 196.78572pt.
+<./inżynierka_zdjecia/2stars.png, id=128, 196.93575pt x 251.7405pt>
+File: ./inżynierka_zdjecia/2stars.png Graphic file (type png)
+<use ./inżynierka_zdjecia/2stars.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/2stars.png  used on input line 8
+56.
+(pdftex.def)             Requested size: 153.93979pt x 196.77931pt.
+<./inżynierka_zdjecia/opinion.png, id=129, 380.01974pt x 130.68825pt>
+File: ./inżynierka_zdjecia/opinion.png Graphic file (type png)
+<use ./inżynierka_zdjecia/opinion.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/opinion.png  used on input line 
+867.
+(pdftex.def)             Requested size: 218.51544pt x 75.14714pt.
+
+
+[20 <./inżynierka_zdjecia/track_view_desktop.png> <./inżynierka_zdjecia/track
+_view_telefon.png>]
+<./inżynierka_zdjecia/create_meeting_1.png, id=135, 444.4605pt x 476.37975pt>
+File: ./inżynierka_zdjecia/create_meeting_1.png Graphic file (type png)
+<use ./inżynierka_zdjecia/create_meeting_1.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/create_meeting_1.png  used on in
+put line 885.
+(pdftex.def)             Requested size: 183.59314pt x 196.77802pt.
+<./inżynierka_zdjecia/create_meeting_2.png, id=136, 413.74574pt x 450.483pt>
+File: ./inżynierka_zdjecia/create_meeting_2.png Graphic file (type png)
+<use ./inżynierka_zdjecia/create_meeting_2.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/create_meeting_2.png  used on in
+put line 896.
+(pdftex.def)             Requested size: 180.73553pt x 196.78337pt.
+
+Underfull \hbox (badness 3838) in paragraph at lines 897--897
+[]\T1/cmr/m/n/12 Rysunek 3.22: Wy-bie-ra-nie uczest-ni-kow
  []
 
 
 
-[25]
-Rozdzia\l  8.
+[21 <./inżynierka_zdjecia/1star.png> <./inżynierka_zdjecia/2stars.png> <./in�
+�ynierka_zdjecia/opinion.png>]
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang3.sty
+File: lstlang3.sty 2024/09/23 1.10c listings language file
+)
+
+! Package Listings Error: Couldn't load requested language.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.915 	]
+        
+The following languages weren't loadable:
+    ,javascript$
+This may cause errors in the sequel.
 
 
-[26
+! Package Listings Error: language javascript undefined.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.915 	]
+        
+The language is not loadable. Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (9.94632pt too wide) in paragraph at lines 920--921
+[][][][][][][][][][][][][][][][][][] 
+ []
+
+
+
+[22 <./inżynierka_zdjecia/create_meeting_1.png> <./inżynierka_zdjecia/create_
+meeting_2.png>]
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang3.sty
+File: lstlang3.sty 2024/09/23 1.10c listings language file
+)
+
+! Package Listings Error: Couldn't load requested language.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.955 		label={lst:geolocation}]
+                                
+The following languages weren't loadable:
+    ,javascript$
+This may cause errors in the sequel.
+
+
+! Package Listings Error: language javascript undefined.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.955 		label={lst:geolocation}]
+                                
+The language is not loadable. Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+<./inżynierka_zdjecia/track_ride_1.jpg, id=148, 925.4575pt x 2055.68pt>
+File: ./inżynierka_zdjecia/track_ride_1.jpg Graphic file (type jpg)
+<use ./inżynierka_zdjecia/track_ride_1.jpg>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_ride_1.jpg  used on input 
+line 980.
+(pdftex.def)             Requested size: 88.58307pt x 196.76588pt.
+<./inżynierka_zdjecia/track_ride_2.jpg, id=149, 925.4575pt x 2055.68pt>
+File: ./inżynierka_zdjecia/track_ride_2.jpg Graphic file (type jpg)
+<use ./inżynierka_zdjecia/track_ride_2.jpg>
+Package pdftex.def Info: ./inżynierka_zdjecia/track_ride_2.jpg  used on input 
+line 991.
+(pdftex.def)             Requested size: 88.58307pt x 196.76588pt.
+
+
+[23 <./inżynierka_zdjecia/track_ride_1.jpg> <./inżynierka_zdjecia/track_ride_
+2.jpg>]
+<./inżynierka_zdjecia/admin_list_users.png, id=153, 764.8575pt x 458.9145pt>
+File: ./inżynierka_zdjecia/admin_list_users.png Graphic file (type png)
+<use ./inżynierka_zdjecia/admin_list_users.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_list_users.png  used on in
+put line 1019.
+(pdftex.def)             Requested size: 327.96031pt x 196.77618pt.
+
+
+[24 <./inżynierka_zdjecia/admin_list_users.png>]
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1035 		// sprawdzenie, czy użytkownik 
+                                         istnieje
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "BC.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1035 		// sprawdzenie, czy użytkownik 
+                                         istnieje
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+Overfull \hbox (2.89798pt too wide) in paragraph at lines 1036--1037
+[][][][][][][][][][][][][] 
+ []
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1040 ...dException("Nie znaleziono użytkownika"
+                                                  )
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "BC.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1040 ...dException("Nie znaleziono użytkownika"
+                                                  )
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+Overfull \hbox (80.42972pt too wide) in paragraph at lines 1040--1041
+[][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (45.18802pt too wide) in paragraph at lines 1044--1045
+[][][][][][][][][][][][][][][][][][] 
+ []
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1045 ... RuntimeException("Twoje konto zostało 
+                                                  zawieszone.");
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "82.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1045 ... RuntimeException("Twoje konto zostało 
+                                                  zawieszone.");
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+Overfull \hbox (157.96146pt too wide) in paragraph at lines 1045--1046
+[][][][][][][][][][][][][][][][][][][][] 
+ []
+
+<./inżynierka_zdjecia/account_suspended.png, id=159, 446.26724pt x 83.1105pt>
+File: ./inżynierka_zdjecia/account_suspended.png Graphic file (type png)
+<use ./inżynierka_zdjecia/account_suspended.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/account_suspended.png  used on i
+nput line 1059.
+(pdftex.def)             Requested size: 218.50943pt x 40.69405pt.
+<./inżynierka_zdjecia/login_suspended.png, id=160, 243.91125pt x 269.20575pt>
+File: ./inżynierka_zdjecia/login_suspended.png Graphic file (type png)
+<use ./inżynierka_zdjecia/login_suspended.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/login_suspended.png  used on inp
+ut line 1070.
+(pdftex.def)             Requested size: 178.2882pt x 196.77734pt.
+<./inżynierka_zdjecia/admin_list_comments.png, id=161, 746.79pt x 277.035pt>
+File: ./inżynierka_zdjecia/admin_list_comments.png Graphic file (type png)
+<use ./inżynierka_zdjecia/admin_list_comments.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_list_comments.png  used on
+ input line 1085.
+(pdftex.def)             Requested size: 386.95422pt x 143.54753pt.
+
+
+[25 <./inżynierka_zdjecia/account_suspended.png> <./inżynierka_zdjecia/login_
+suspended.png>]
+<./inżynierka_zdjecia/admin_list_tracks_approve.png, id=167, 744.98325pt x 505
+.89pt>
+File: ./inżynierka_zdjecia/admin_list_tracks_approve.png Graphic file (type pn
+g)
+<use ./inżynierka_zdjecia/admin_list_tracks_approve.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_list_tracks_approve.png  u
+sed on input line 1101.
+(pdftex.def)             Requested size: 289.78067pt x 196.7791pt.
+
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2024/09/23 1.10c listings language file
+)
+(C:\Users\arekc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang3.sty
+File: lstlang3.sty 2024/09/23 1.10c listings language file
+)
+
+! Package Listings Error: Couldn't load requested language.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1110 	label={lst:validation}	]
+                                
+The following languages weren't loadable:
+    ,javascript$
+This may cause errors in the sequel.
+
+
+! Package Listings Error: language javascript undefined.
+
+See the Listings package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1110 	label={lst:validation}	]
+                                
+The language is not loadable. Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+
+[26 <./inżynierka_zdjecia/admin_list_comments.png> <./inżynierka_zdjecia/admi
+n_list_tracks_approve.png>]
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1119 			alt={`Zdjęcie 
+                         szlaku ${track.name}`}
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "99.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1119 			alt={`Zdjęcie 
+                         szlaku ${track.name}`}
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1125 		<p>Brak zdjęć 
+                         dla tego szlaku.</p>
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "99.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1125 		<p>Brak zdjęć 
+                         dla tego szlaku.</p>
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1125 		<p>Brak zdjęć 
+                         dla tego szlaku.</p>
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "87.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1125 		<p>Brak zdjęć 
+                         dla tego szlaku.</p>
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia 
+                     będą widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "99.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia 
+                     będą widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia będą 
+                            widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "99.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia będą 
+                            widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (�\expandafter).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia będą 
+                            widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "85.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1128 		<p>Zdjęcia będą 
+                            widoczne po zatwierdzeniu przez administratora.</p>
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+Overfull \hbox (150.91312pt too wide) in paragraph at lines 1128--1129
+[][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+<./inżynierka_zdjecia/admin_list_tracks.png, id=173, 747.9945pt x 501.67426pt>
+
+File: ./inżynierka_zdjecia/admin_list_tracks.png Graphic file (type png)
+<use ./inżynierka_zdjecia/admin_list_tracks.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_list_tracks.png  used on i
+nput line 1140.
+(pdftex.def)             Requested size: 293.39445pt x 196.77744pt.
+
+
+[27]
+<./inżynierka_zdjecia/admin_list_tracks_view.png, id=177, 689.57625pt x 520.94
+624pt>
+File: ./inżynierka_zdjecia/admin_list_tracks_view.png Graphic file (type png)
+<use ./inżynierka_zdjecia/admin_list_tracks_view.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_list_tracks_view.png  used
+ on input line 1151.
+(pdftex.def)             Requested size: 260.4739pt x 196.77722pt.
+
+
+[28 <./inżynierka_zdjecia/admin_list_tracks.png> <./inżynierka_zdjecia/admin_
+list_tracks_view.png>]
+<./inżynierka_zdjecia/admin_announce.png, id=183, 626.94225pt x 371.58826pt>
+File: ./inżynierka_zdjecia/admin_announce.png Graphic file (type png)
+<use ./inżynierka_zdjecia/admin_announce.png>
+Package pdftex.def Info: ./inżynierka_zdjecia/admin_announce.png  used on inpu
+t line 1164.
+(pdftex.def)             Requested size: 332.00995pt x 196.78207pt.
+
+
+[29 <./inżynierka_zdjecia/admin_announce.png>]
+Rozdzia\l  4.
+
+
+[30
 
 ]
 
-[27
+[31]
+Rozdzia\l  5.
+
+
+[32
+
+]
+
+[33
 
 ] (basic.aux)
  ***********
@@ -911,37 +1545,34 @@ Package logreq Info: Writing requests to 'basic.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 14280 strings out of 468225
- 260458 string characters out of 5432973
- 1113187 words of memory out of 5000000
- 42657 multiletter control sequences out of 15000+600000
- 640975 words of font info for 67 fonts, out of 8000000 for 9000
+ 14698 strings out of 468225
+ 277639 string characters out of 5432973
+ 1113799 words of memory out of 5000000
+ 43060 multiletter control sequences out of 15000+600000
+ 637744 words of font info for 61 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 63i,11n,66p,1184b,1735s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 63i,9n,66p,1184b,1735s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
 1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
 0\eccc1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
 /dpi600\ecti1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
 pen/ec/dpi600\tcrm1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour
-/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/
-ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fon
-ts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:\Users\arekc\AppData\Local\MiKT
-eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\arekc\AppData\Loca
-l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\arekc\AppDat
-a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\arekc\
-AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\
-arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\
-Users\arekc\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk
+/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fonts/pk/
+ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\arekc\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\arekc\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\arekc\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\arekc\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk><C:/Users/arekc/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/User
+s/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb
 ><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
-mex10.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
-onts/cm/cmmi12.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/pu
-blic/amsfonts/cm/cmmi8.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/
-type1/public/amsfonts/cm/cmr12.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTe
-X/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/arekc/AppData/Local/Program
-s/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on basic.pdf (28 pages, 2598449 bytes).
+mmi8.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfo
+nts/cm/cmr12.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmr8.pfb><C:/Users/arekc/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmsy10.pfb>
+Output written on basic.pdf (34 pages, 4246109 bytes).
 PDF statistics:
- 687 PDF objects out of 1000 (max. 8388607)
+ 623 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 61 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 176 words of extra memory for PDF output out of 10000 (max. 10000000)
 
